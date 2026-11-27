@@ -15,6 +15,7 @@
 - [UI 功能与资源总清单 CSV](docs/UI功能与资源总清单.csv) · [机器可读完整清单](docs/UI_MASTER_MANIFEST.json)。
 - [正式图片资源](assets/) · [资源参数总清单](docs/ASSET_MASTER_MANIFEST.json)。
 - [Unity 导入建议](docs/UNITY_IMPORT.md) · [字体、文案与布局](docs/STYLE_AND_LAYOUT.md)。
+- [逐图参考规范](docs/ART_REFERENCE_WORKFLOW.md)：后续每次生成／编辑前实际打开并输入参考，交付逐图列出绝对路径和用途。
 - [验收结果](docs/ACCEPTANCE.md) · [来源与项目关联](docs/SOURCES.md)。
 - [经理参数化头像专项核查](docs/MANAGER_FACE_RESOURCE_AUDIT.md)：8张完整预设与可替换部件分别验收，见[当前专项状态](records/manager-customization-audit.json)。
 
@@ -47,7 +48,7 @@ UI 原生AI图实际为1672×941、1254×1254和1774×887；新增世界图集�
 - 美术参考：`F:/work/image`，实际素材与读取文档见`docs/art-references.json`。
 - 美术参考库保持只读；本项目关联的权威记录为[本地关联说明](docs/image-reference-associations.md)。
 - 本次成果：[luhailong-python/OpenTTD_UI_20261026_060146](https://github.com/luhailong-python/OpenTTD_UI_20261026_060146)，分支 `main`；[Git交付说明](docs/GIT_DELIVERY.md)。
-- `reference/`已在本项目.gitignore排除，后续提交不整体混入参考源码。本阶段没有提交、推送或发布；没有操作F盘共享Git的HEAD、index或refs。
+- `reference/`已在本项目.gitignore排除，提交不整体混入参考源码。整包已提交并推送至上述独立成果仓库；没有操作F盘共享Git的HEAD、index或refs。
 
 ## 下一阶段 Unity
 
