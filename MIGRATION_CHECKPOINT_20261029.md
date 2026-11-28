@@ -19,3 +19,9 @@
 真实状态为 local-art-checks-passed; user-art-review-pending，fullGameLocalArtAccepted=true，remaining=[]。最终报告SHA256：ee436918ad27eb57d65ecf93b7e3a132bb30e43784dc60a18f3923b2dd6571d1。当前制作范围已无已知待制作或待修美术，用户最终审美确认与Unity运行仍分别为待确认/未开展。后续不要按品牌整合前的旧检查点重复返工。
 
 最终交付复核已清理主预览和总览的过期Git文案、主菜单清单中的临时名称备注；26项浏览器检查、6001项UI检查及上述最新整包终检通过。正式PNG、整屏和状态字节未改，见[交付复核记录](records/delivery-final-recheck.json)。
+
+## 2026-11-28当前接续
+
+前述计数、时刻与报告SHA是品牌整合阶段的历史快照。当前完整终检已刷新：230639项通过、0失败、0警告；报告SHA256为`2e3bc0267c596cc63930d56aec99f667dde2826190d1eea5c9dae3d2d927d571`。
+
+当前为整款美术本地检查包，用户审美待确认。最短入口为[三步审阅页](previews/art-review/index.html)，[逐图实际参考核查](docs/IMAGE_REFERENCE_REVIEW.md)及[当前复核记录](records/current-art-review.json)补充主视觉、现有游戏视角和历史原件证据。正式图片未重绘，F盘只读，Unity未接入。确认后再统一核对正式发布和母库引用。

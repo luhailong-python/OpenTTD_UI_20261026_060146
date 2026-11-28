@@ -1,6 +1,6 @@
 {
   "schema": "cloud-route.full-game-acceptance.v1",
-  "checkedAt": "2026-10-30T02:52:41.681371+00:00",
+  "checkedAt": "2026-11-28T10:55:05.596188+00:00",
   "status": "local-art-checks-passed; user-art-review-pending",
   "mechanicalSnapshotPassed": true,
   "fullGameLocalArtAccepted": true,
@@ -8,7 +8,7 @@
   "unityValidated": false,
   "gitSubmitted": false,
   "counts": {
-    "passedChecks": 230631,
+    "passedChecks": 230639,
     "failures": 0,
     "warnings": 0,
     "formalPNGs": 12212,
@@ -53,12 +53,17 @@
   "audit": "records/full-game-art-audit.json",
   "remaining": [],
   "acceptanceRule": "No whole-game acceptance claim while an upstream requirement, required state, stale aggregate, failed check or local visual review remains unresolved. User art approval and Unity runtime approval are separate.",
+  "historicalReferenceInputEvidence": {
+    "record": "records/full-game-art-audit.json",
+    "resolvedOccurrences": 186,
+    "rule": "Only exact historical input hashes in bundled reference copies or documented direct-copy archives are accepted; original generation records remain unchanged."
+  },
   "brandIntegration": {
     "schema": "cloud-route.brand-integration-validation.v1",
-    "checkedAt": "2026-10-30T02:52:27.524481+00:00",
+    "checkedAt": "2026-11-28T10:54:52.902582+00:00",
     "complete": true,
     "passed": true,
-    "passedChecks": 2362,
+    "passedChecks": 2363,
     "failed": 0,
     "checks": [
       {
@@ -18515,6 +18520,11 @@
       {
         "code": "brand.no-provisional-active-HTML-visible-copy",
         "passed": true,
+        "file": "previews/art-review/index.html"
+      },
+      {
+        "code": "brand.no-provisional-active-HTML-visible-copy",
+        "passed": true,
         "file": "previews/branding/index.html"
       },
       {
@@ -22029,7 +22039,7 @@
   },
   "brandIntegrationRecord": {
     "file": "records/brand-integration-validation.json",
-    "sha256": "d059aa221c53f9eed6c64bf984173c50251032e0e15c3fea895b974038e487f1"
+    "sha256": "a1fd1d6826f66e1aa920c5b5c135ab13f3b93c1760d9a25e9e49a7260cdbad22"
   },
   "supplementalArt": {
     "manager": {

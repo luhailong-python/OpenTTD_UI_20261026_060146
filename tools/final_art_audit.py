@@ -57,6 +57,7 @@ class Audit:
         self.coverage = {}
         self.animation_specs = []
         self.brand_checks = []
+        self.historical_reference_resolutions = []
 
     def rel(self, path):
         try:
@@ -79,6 +80,26 @@ class Audit:
         value = load(path)
         self.read_files[path] = self.sha(path)
         return value
+
+    def reference_input(self, path, expected_sha):
+        """Resolve bundled reference/direct-copy archives by exact recorded SHA.
+
+        The external library may replace a file at its original input path.
+        This never rewrites the submitted path or accepts a different image.
+        """
+        path = Path(path)
+        if path.is_file() and self.sha(path) == expected_sha:
+            return path
+        normalized = str(path).replace("\\", "/")
+        for suffix, name in (("/designs/mail-ui-v1/01-mail-event.png", "01-mail-event.png"),
+                             ("/designs/team-ui-v2/team-ui-v2.png", "team-ui-v2.png"),
+                             ("/designs/attribute-panels/exact-20261022/staged/Assets/Resources/UI/Ugui/AttributeExact20261022/slider_fill.png", "slider_fill.png"),
+                             ("/designs/attribute-panels/exact-20261022/staged/Assets/Resources/UI/Ugui/AttributeExact20261022/slider_track.png", "slider_track.png")):
+            if normalized.endswith(suffix):
+                archive = self.root / "docs/reference-images" / name
+                if archive.is_file() and self.sha(archive) == expected_sha:
+                    return archive
+        return path
 
     def check(self, condition, code, file=None, detail=None, level="FAIL"):
         self.counts["passed" if condition else level] += 1
@@ -229,9 +250,17 @@ class Audit:
                 self.check(any(n.endswith(suffix) for n in ref_names) and any(str(n).replace("\\", "/").endswith(suffix) for n in submitted_refs), "master.actual-style-reference", path, suffix)
             for reference in refs:
                 p = record_file(reference.get("path", "__missing__"))
-                self.check(p.is_file(), "master.reference-exists", path, str(p))
-                if p.is_file():
-                    self.check(self.sha(p) == reference.get("sha256"), "master.reference-hash", path, str(p))
+                verified = self.reference_input(p, reference.get("sha256"))
+                self.check(verified.is_file(), "master.reference-exists", path, str(verified))
+                if verified.is_file():
+                    self.check(self.sha(verified) == reference.get("sha256"), "master.reference-hash", path, str(verified))
+                if verified != p:
+                    self.historical_reference_resolutions.append({
+                        "kind": "native-image-reference", "record": self.rel(path), "submittedPath": reference.get("submittedPath", str(p)),
+                        "recordedSHA256": reference.get("sha256"), "exactArchivedInput": self.rel(verified),
+                        "archivedSHA256": self.sha(verified), "currentSubmittedPathExists": p.is_file(),
+                        "currentSubmittedPathSHA256": self.sha(p) if p.is_file() else None,
+                        "resolution": "Existing bundled copy matches the historical input SHA exactly; submitted path and generation record unchanged."})
             self.master_records.append({"record": self.rel(path), "recordSHA256": self.sha(path),
                 "file": self.rel(image_path), "sha256": q.get("sha256"), "nativeSize": [q.get("width"), q.get("height")],
                 "actualModel": q.get("actualModel"), "actualQuality": q.get("actualQuality"),
@@ -321,9 +350,17 @@ class Audit:
             self.check(bool(provenance), "formal.provenance-present", path)
             for source in self.source_refs(provenance):
                 p = self.file(source["file"])
-                self.check(p.is_file(), "formal.source-file-exists", path, source["file"])
-                if p.is_file():
-                    self.check(self.sha(p) == source["sha256"], "formal.source-sha256", path, source["file"])
+                verified = self.reference_input(p, source["sha256"])
+                self.check(verified.is_file(), "formal.source-file-exists", path, str(verified))
+                if verified.is_file():
+                    self.check(self.sha(verified) == source["sha256"], "formal.source-sha256", path, str(verified))
+                if verified != p:
+                    self.historical_reference_resolutions.append({
+                        "kind": "retained-byte-copy-source", "formalAsset": self.rel(path), "originalSourcePath": source["file"],
+                        "recordedSHA256": source["sha256"], "exactArchivedInput": self.rel(verified),
+                        "archivedSHA256": self.sha(verified), "currentOriginalPathExists": p.is_file(),
+                        "preservationRecord": "records/historical-source-archives.json",
+                        "resolution": "Exact original-source hash preserved from a historically declared byte-for-byte copy; not an independently recovered external original."})
 
     def ui_audit(self):
         q = self.read(self.root / "docs/UI_MASTER_MANIFEST.json")
@@ -744,6 +781,10 @@ class Audit:
         write(self.root / "records/full-game-art-audit.json", report)
         status = {"schema": "cloud-route.full-game-acceptance.v1", "checkedAt": report["finishedAt"], "status": "production-or-final-review-pending", "mechanicalSnapshotPassed": self.counts["FAIL"] == 0, "fullGameLocalArtAccepted": False, "userArtAccepted": False, "unityValidated": False, "gitSubmitted": False, "counts": report["summary"], "worldCoverage": self.coverage, "audit": "records/full-game-art-audit.json", "remaining": [{"level": x["level"], "code": x["code"], "file": x.get("file"), "detail": x.get("detail")} for x in self.issues], "acceptanceRule": "No whole-game acceptance claim while an upstream requirement, required state, stale aggregate, failed check or local visual review remains unresolved. User art approval and Unity runtime approval are separate."}
         report["independentVisualReview"] = self.visual_review
+        report["historicalReferenceInputResolutions"] = self.historical_reference_resolutions
+        status["historicalReferenceInputEvidence"] = {
+            "record": "records/full-game-art-audit.json", "resolvedOccurrences": len(self.historical_reference_resolutions),
+            "rule": "Only exact historical input hashes in bundled reference copies or documented direct-copy archives are accepted; original generation records remain unchanged."}
         report["brandIntegration"] = self.brand_integration
         report["summary"]["brandFormalPNGs"] = self.brand_integration.get("formalPNGs", 0)
         report["summary"]["brandNativePNGs"] = self.brand_integration.get("nativePNGs", 0)

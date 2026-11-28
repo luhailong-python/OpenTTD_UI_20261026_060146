@@ -1,0 +1,239 @@
+{
+  "schema": "cloud-route.current-art-review.v1",
+  "checkedAt": "2026-11-28T11:00:07.732587+00:00",
+  "status": "local-art-checks-passed; user-art-review-pending",
+  "scope": "Current main-visual and game-view sample inspection, documentary reference verification and full offline audit against the existing 550-requirement / 12,212-PNG baseline. Not a user-art approval or Unity runtime audit.",
+  "actualVisualReview": [
+    {
+      "file": "branding/yuntu-wanli/brand-preview.jpg",
+      "sha256": "e2eb59f6e58ff9e9eb00cc062e9eddfa6bc2d01cac1ede7c6cd1aa748733a711",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed: correct four-character title, jade/ivory/gold train-and-cloud emblem, distinct light/dark applications and small symbols. No blocking clipping observed."
+    },
+    {
+      "file": "previews/world/assembled-transport-town.png",
+      "sha256": "eedd8b4311e79b9069f9d853f09309a9b26e4e038e34d8c25ddd8f9c08cac2db",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed: existing formal terrain, buildings, railway, road and ship assets assembled in the declared isometric view. No new blank/missing-object region or blocking silhouette defect observed; engine depth/traffic remains outside this preview.",
+      "additionalActualReviews": [
+        {
+          "file": "previews/world/assembled-transport-town.png",
+          "sha256": "eedd8b4311e79b9069f9d853f09309a9b26e4e038e34d8c25ddd8f9c08cac2db",
+          "reviewer": "current_visual_review",
+          "status": "passed-local",
+          "finding": "等距地面、地物、建筑与交通载具风格一致，样例未见透明裂口或明显漂浮裁片。"
+        }
+      ]
+    },
+    {
+      "file": "designs/01-main-menu.png",
+      "sha256": "46fe20cc7c6d3d9ddbd5cc4ea8099d69f0b7c381a2fee910c6b28e1f13af9aa6",
+      "reviewer": "current_visual_review",
+      "status": "passed-local",
+      "finding": "正式云途万里Logo完整；主次操作及口号分层清楚，未见裁切或阻塞重叠。"
+    },
+    {
+      "file": "designs/09-main-hud.png",
+      "sha256": "f90b089ecd1500493494759e9ba1fef3f36ee5aba99d16cd87695d34ed52182c",
+      "reviewer": "current_visual_review",
+      "status": "passed-local",
+      "finding": "游戏名、公司名、日期及资金区分明确；工具与右侧概况面板可读，未见压住标签。"
+    },
+    {
+      "file": "previews/full-game-overview.jpg",
+      "sha256": "e4e2a653af57da21e4895ac5e7c441c427261d22b59f847a443ebbef4666aa94",
+      "reviewer": "current_visual_review",
+      "status": "passed-local",
+      "finding": "品牌、4张UI、实际世界拼装与车辆图册排版完整，底部Git信息及阶段边界清楚。"
+    },
+    {
+      "file": "previews/vehicles/family-overview.jpg",
+      "sha256": "4e2cd8786914f624d46c5fdcddd30760e974f3e97868045b4ad7cfd0b68e1492",
+      "reviewer": "current_visual_review",
+      "status": "passed-local",
+      "finding": "27家族轮廓完整，玉绿/米金材质统一，铁路、公路、水运、航空类别可辨。"
+    },
+    {
+      "file": "previews/world/bridge-joins-page1.jpg",
+      "sha256": "2ec4708d096ce02fec2e80e540af2925d5e3b61f4f774d7bc5d7c69b63be5f8f",
+      "reviewer": "current_visual_review",
+      "status": "passed-local",
+      "finding": "木桥双轴三跨及上下坡组合的路面、栏杆连续，未见开放接缝或断层。"
+    },
+    {
+      "file": "previews/world/lock-states-contact.jpg",
+      "sha256": "a2011e4462926fd32e2158020f75213421537633e29d72351f22b8d61982ef1c",
+      "reviewer": "current_visual_review",
+      "status": "passed-local",
+      "finding": "NE/SE低、中、高水位和开闭可辨，开门通道与固定外墙无明显旧姿态残影。"
+    },
+    {
+      "file": "previews/world/foundation-terrain-assembly-1.jpg",
+      "sha256": "1903873890dff0fffcb2bf2af0c3649df41479182db38abfec891d616d5d0717",
+      "reviewer": "current_visual_review",
+      "status": "passed-local",
+      "finding": "平整、倾斜、半格和特殊铁路支撑的草地/石面关系清楚，半格有效占地与支撑符合既定合同。"
+    }
+  ],
+  "formalArtIntegrityRecord": "records/current-formal-art-integrity.json",
+  "referenceReviewRecord": "docs/IMAGE_REFERENCE_REVIEW.json",
+  "browserReviewRecord": "records/art-review-browser-validation.json",
+  "newFormalImages": 0,
+  "userArtAccepted": false,
+  "unityValidated": false,
+  "releaseStatus": "pending-user-art-approval",
+  "masterLibraryReferenceUpdate": "pending-user-art-approval; F-reference-library-read-only",
+  "publicReferenceComparison": [
+    {
+      "absolutePath": "F:/work/image/designs/mail-ui-v1/01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "reviewer": "current_visual_review",
+      "purpose": "Current paper/jade/gold hierarchy and hand-painted ornament comparison; not substituted for historic input."
+    },
+    {
+      "absolutePath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "reviewer": "current_visual_review",
+      "purpose": "Current panel/tab/button-family comparison; not substituted for historic input."
+    }
+  ],
+  "directCopyComponentReview": [
+    {
+      "file": "assets/common/reference-slider-fill.png",
+      "sha256": "1803af501f7fcfd94dfb3d88098187a06e6f101037bb104ff5d6532afed8dcf3",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed the unchanged rounded slider component before preserving its exact existing bytes as a reference archive. No crop, resampling or repaint."
+    },
+    {
+      "file": "assets/common/reference-slider-track.png",
+      "sha256": "5d0f19629caecfeedb87ea9443933f781f8c644595c627c170f9b1e77f4fc570",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed the unchanged rounded slider component before preserving its exact existing bytes as a reference archive. No crop, resampling or repaint."
+    }
+  ],
+  "browserScreenshots": [
+    {
+      "file": "records/art-review-desktop.png",
+      "sha256": "92a942b66b4aa05408b6c44a97eafbe9b4a50e8734174102515ad28fe861c808",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed: header, approval-pending badge, three-step navigation and existing-art plates fit."
+    },
+    {
+      "file": "records/art-review-mobile.png",
+      "sha256": "e1c552f337e5cb56a64953dc7afea86aedab1bef5c7aa86f3a608520f9d018e5",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed: header, approval-pending badge, three-step navigation and existing-art plates fit."
+    },
+    {
+      "file": "records/art-review-pumpjack-a.png",
+      "sha256": "20e66fb0cf939e3df68be12e25de7ebe09bfeac28af2e7e4eeb28e2f142a0651",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed."
+    },
+    {
+      "file": "records/art-review-pumpjack-b.png",
+      "sha256": "10ebd803c620b43863c170972d1327d7c1f0aa8cd44187631b015ec1c9926df0",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed."
+    },
+    {
+      "file": "records/art-review-pumpjack-c.png",
+      "sha256": "9293def5cfe647b259a948cd55ca29dbdad950711759c3be97f95e766547d9eb",
+      "reviewer": "root",
+      "status": "passed-local",
+      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed."
+    }
+  ],
+  "deliveryStage": "whole-game-local-art-package; user-art-review-pending",
+  "fullGameLocalArtAccepted": true,
+  "openFindings": [],
+  "remainingArtProductionItems": [],
+  "remainingUserReview": [
+    "Confirm the overall main visual, game-view proportions/readability and key state presentation through previews/art-review/index.html."
+  ],
+  "newReferenceArchives": 2,
+  "newQAScreenshots": 5,
+  "checks": {
+    "wholeGame": {
+      "file": "records/full-game-art-audit.json",
+      "sha256": "2e3bc0267c596cc63930d56aec99f667dde2826190d1eea5c9dae3d2d927d571",
+      "passedChecks": 230639,
+      "failures": 0,
+      "warnings": 0,
+      "inputsStable": true
+    },
+    "references": {
+      "file": "docs/IMAGE_REFERENCE_REVIEW.json",
+      "sha256": "162a0c5e0dfab0a55ea07ed02026d2774107520aea425acbb860d1ff2c8bf4e4",
+      "nativeImages": 90,
+      "directImageInputOccurrences": 295,
+      "matched": 295,
+      "legacyDirectCopySources": 2,
+      "unresolvedIssues": 0
+    },
+    "reviewBrowser": {
+      "file": "records/art-review-browser-validation.json",
+      "sha256": "b0612497c63116e06f0aa570caa17f0bd96f381064ebef66f5d647932f22e350",
+      "passedChecks": 17,
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    "archiveResolverNegativeAndPositiveCases": {
+      "passed": 5,
+      "scope": "Exact original/archived input accepted; wrong archived bytes remain rejected for both native reference and direct-copy source paths."
+    }
+  },
+  "resolvedFindings": [
+    "Two public reference paths now contain changed bytes; exact existing bundled originals verified by their recorded hashes, with submitted paths preserved.",
+    "Two missing external slider source paths resolved by preserving the existing historically declared byte-for-byte copies, with the independent-original limitation disclosed.",
+    "Added a three-step user review route with native-size links, critical state and actual installed-animation samples."
+  ],
+  "evidenceLimitations": [
+    "82 historical native generation records do not include separate call receipts. They retain reference paths, order and hashes; this is disclosed rather than invented.",
+    "Documentary input checking cannot retrospectively prove a human opened every image before historical generation.",
+    "The targeted visual sample is not a fresh manual review of every asset or a user aesthetic approval.",
+    "No Unity integration, game-runtime validation, formal release or master-library approval is asserted."
+  ],
+  "inputSnapshots": [
+    {
+      "file": "docs/FULL_GAME_ACCEPTANCE_STATUS.json",
+      "sha256": "92a791947e56e4e03ffb8eae2346648265289e13e6e647566799db934a8050c8"
+    },
+    {
+      "file": "docs/IMAGE_REFERENCE_REVIEW.json",
+      "sha256": "162a0c5e0dfab0a55ea07ed02026d2774107520aea425acbb860d1ff2c8bf4e4"
+    },
+    {
+      "file": "docs/IMAGE_REFERENCE_REVIEW.md",
+      "sha256": "823e8f840358c37f79f5fb87fc5851c2559448e0e67254c66adfaac73c86f1b1"
+    },
+    {
+      "file": "records/current-formal-art-integrity.json",
+      "sha256": "b83eebc080bcb64f6a7d51240728841ae44fb6d329d24c8546f241e2064ba807"
+    },
+    {
+      "file": "records/historical-source-archives.json",
+      "sha256": "c09b1e6530d6ec4bf090870a384a477370bd7657d11419241692eace09a56523"
+    },
+    {
+      "file": "records/art-review-page-inputs.json",
+      "sha256": "c84f9e934dc9e0bb3056edee0218f126450898987f279f8b2641ba4b7aed5cd4"
+    },
+    {
+      "file": "records/art-review-browser-validation.json",
+      "sha256": "b0612497c63116e06f0aa570caa17f0bd96f381064ebef66f5d647932f22e350"
+    },
+    {
+      "file": "previews/art-review/index.html",
+      "sha256": "38847f19eeebf6c75de6c8c84b7b32f053199475eb656e4c318d1bdaa2860241"
+    }
+  ]
+}

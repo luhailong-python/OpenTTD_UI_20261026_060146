@@ -1,0 +1,29 @@
+{
+  "schema": "cloud-route.current-formal-art-integrity.v1",
+  "checkedAt": "2026-11-28T10:41:22.376302+00:00",
+  "formalPNGCount": 12212,
+  "missingFiles": [],
+  "hashMismatches": [],
+  "sourceManifestCount": 361,
+  "staleSourceManifests": [],
+  "passed": true,
+  "index": {
+    "file": "docs/ART_RESOURCE_INDEX.json",
+    "sha256": "815291e3d6bc89953ad8c288eacead337b765c7ea9fe61c01bdeddd33fac9292"
+  },
+  "baselineAudit": {
+    "file": "records/full-game-art-audit.json",
+    "sha256": "ee436918ad27eb57d65ecf93b7e3a132bb30e43784dc60a18f3923b2dd6571d1",
+    "historicalSnapshotCommit": "af723294478f688ec1b97244e3c5a338fba378e8"
+  },
+  "scope": "Exact PNG and production-manifest bytes compared with the existing accepted offline baseline. No new semantic/game-runtime or user-art approval inferred.",
+  "currentFullAuditConfirmation": {
+    "file": "records/full-game-art-audit.json",
+    "sha256": "2e3bc0267c596cc63930d56aec99f667dde2826190d1eea5c9dae3d2d927d571",
+    "finishedAt": "2026-11-28T10:55:05.596188+00:00",
+    "passedChecks": 230639,
+    "failures": 0,
+    "warnings": 0,
+    "inputsStable": true
+  }
+}

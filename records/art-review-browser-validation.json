@@ -1,0 +1,191 @@
+{
+  "schema": "cloud-route.art-review-browser.v1",
+  "checkedAt": "2026-11-28T10:56:56.300Z",
+  "scope": "Existing-art local review page. No Unity or user-approval validation.",
+  "checks": [
+    {
+      "name": "formal review title",
+      "passed": true
+    },
+    {
+      "name": "user art approval explicitly pending",
+      "passed": true
+    },
+    {
+      "name": "three short review sections",
+      "passed": true
+    },
+    {
+      "name": "all three navigation anchors present",
+      "passed": true
+    },
+    {
+      "name": "ten existing review plates",
+      "passed": true
+    },
+    {
+      "name": "local image and handoff links exist",
+      "passed": true,
+      "detail": {
+        "missing": [],
+        "deferredSelfOutput": []
+      }
+    },
+    {
+      "name": "actual reference report linked",
+      "passed": true
+    },
+    {
+      "name": "full interface and world galleries linked",
+      "passed": true
+    },
+    {
+      "name": "eight installed industry clips linked",
+      "passed": true
+    },
+    {
+      "name": "release and master-library follow-up held for confirmation",
+      "passed": true
+    },
+    {
+      "name": "offline scope and no new formal images disclosed",
+      "passed": true
+    },
+    {
+      "name": "all actual preview images decode",
+      "passed": true,
+      "detail": [
+        {
+          "source": "../../branding/yuntu-wanli/logo-main.png",
+          "width": 1860,
+          "height": 845
+        },
+        {
+          "source": "../../previews/full-game-overview.jpg",
+          "width": 3200,
+          "height": 2380
+        },
+        {
+          "source": "../../branding/yuntu-wanli/brand-preview.jpg",
+          "width": 1600,
+          "height": 1300
+        },
+        {
+          "source": "../../designs/01-main-menu.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "source": "../../designs/09-main-hud.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "source": "../../previews/world/assembled-transport-town.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "source": "../../previews/vehicles/family-overview.jpg",
+          "width": 1800,
+          "height": 1350
+        },
+        {
+          "source": "../../previews/world/bridge-joins-page1.jpg",
+          "width": 1880,
+          "height": 1400
+        },
+        {
+          "source": "../../previews/world/lock-states-contact.jpg",
+          "width": 1200,
+          "height": 840
+        },
+        {
+          "source": "../../previews/world/foundation-terrain-assembly-1.jpg",
+          "width": 1200,
+          "height": 1320
+        },
+        {
+          "source": "../../previews/world/industry-assembly/pumpjack-beam.gif",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "name": "desktop viewport fits",
+      "passed": true
+    },
+    {
+      "name": "installed industry sample actually animates in browser",
+      "passed": true,
+      "detail": {
+        "observedFrames": 3,
+        "distinctRenders": 3
+      }
+    },
+    {
+      "name": "review navigation works",
+      "passed": true
+    },
+    {
+      "name": "mobile viewport fits",
+      "passed": true
+    },
+    {
+      "name": "mobile review navigation visible",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "inputSnapshots": [
+    {
+      "file": "previews/art-review/index.html",
+      "sha256": "38847f19eeebf6c75de6c8c84b7b32f053199475eb656e4c318d1bdaa2860241"
+    },
+    {
+      "file": "tools/build_art_review.py",
+      "sha256": "155be928dd405da0297d7296ba804219a1f399f27f34cf1bf0b17142d9cf3858"
+    },
+    {
+      "file": "docs/USER_ART_REVIEW.md",
+      "sha256": "71a26fdb001ffb6fa7ee4021f0e2322cc45c30c3f682a54512be3c29417aaac7"
+    },
+    {
+      "file": "docs/IMAGE_REFERENCE_REVIEW.md",
+      "sha256": "823e8f840358c37f79f5fb87fc5851c2559448e0e67254c66adfaac73c86f1b1"
+    },
+    {
+      "file": "docs/IMAGE_REFERENCE_REVIEW.json",
+      "sha256": "162a0c5e0dfab0a55ea07ed02026d2774107520aea425acbb860d1ff2c8bf4e4"
+    },
+    {
+      "file": "records/art-review-page-inputs.json",
+      "sha256": "c84f9e934dc9e0bb3056edee0218f126450898987f279f8b2641ba4b7aed5cd4"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "records/art-review-desktop.png",
+      "sha256": "92a942b66b4aa05408b6c44a97eafbe9b4a50e8734174102515ad28fe861c808"
+    },
+    {
+      "file": "records/art-review-mobile.png",
+      "sha256": "e1c552f337e5cb56a64953dc7afea86aedab1bef5c7aa86f3a608520f9d018e5"
+    },
+    {
+      "file": "records/art-review-pumpjack-a.png",
+      "sha256": "20e66fb0cf939e3df68be12e25de7ebe09bfeac28af2e7e4eeb28e2f142a0651"
+    },
+    {
+      "file": "records/art-review-pumpjack-b.png",
+      "sha256": "10ebd803c620b43863c170972d1327d7c1f0aa8cd44187631b015ec1c9926df0"
+    },
+    {
+      "file": "records/art-review-pumpjack-c.png",
+      "sha256": "9293def5cfe647b259a948cd55ca29dbdad950711759c3be97f95e766547d9eb"
+    }
+  ],
+  "passed": true
+}
