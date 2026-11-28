@@ -1,6 +1,6 @@
 {
   "schema": "cloud-route.current-art-review.v1",
-  "checkedAt": "2026-11-28T11:00:07.732587+00:00",
+  "checkedAt": "2026-11-28T11:06:37.210651+00:00",
   "status": "local-art-checks-passed; user-art-review-pending",
   "scope": "Current main-visual and game-view sample inspection, documentary reference verification and full offline audit against the existing 550-requirement / 12,212-PNG baseline. Not a user-art approval or Unity runtime audit.",
   "actualVisualReview": [
@@ -121,35 +121,40 @@
       "sha256": "92a942b66b4aa05408b6c44a97eafbe9b4a50e8734174102515ad28fe861c808",
       "reviewer": "root",
       "status": "passed-local",
-      "finding": "Actually viewed: header, approval-pending badge, three-step navigation and existing-art plates fit."
+      "finding": "Actually viewed: header, approval-pending badge, three-step navigation and existing-art plates fit.",
+      "reviewedAt": "2026-11-28T11:06:37.210651+00:00"
     },
     {
       "file": "records/art-review-mobile.png",
       "sha256": "e1c552f337e5cb56a64953dc7afea86aedab1bef5c7aa86f3a608520f9d018e5",
       "reviewer": "root",
       "status": "passed-local",
-      "finding": "Actually viewed: header, approval-pending badge, three-step navigation and existing-art plates fit."
+      "finding": "Actually viewed: header, approval-pending badge, three-step navigation and existing-art plates fit.",
+      "reviewedAt": "2026-11-28T11:06:37.210651+00:00"
     },
     {
       "file": "records/art-review-pumpjack-a.png",
       "sha256": "20e66fb0cf939e3df68be12e25de7ebe09bfeac28af2e7e4eeb28e2f142a0651",
       "reviewer": "root",
       "status": "passed-local",
-      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed."
+      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed.",
+      "reviewedAt": "2026-11-28T11:06:37.210651+00:00"
     },
     {
       "file": "records/art-review-pumpjack-b.png",
       "sha256": "10ebd803c620b43863c170972d1327d7c1f0aa8cd44187631b015ec1c9926df0",
       "reviewer": "root",
       "status": "passed-local",
-      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed."
+      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed.",
+      "reviewedAt": "2026-11-28T11:06:37.210651+00:00"
     },
     {
       "file": "records/art-review-pumpjack-c.png",
       "sha256": "9293def5cfe647b259a948cd55ca29dbdad950711759c3be97f95e766547d9eb",
       "reviewer": "root",
       "status": "passed-local",
-      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed."
+      "finding": "Actually viewed temporal browser capture: moving beam/rod take differs subtly across captures; base structures stay fixed, no blocking old-pose residual observed.",
+      "reviewedAt": "2026-11-28T11:06:37.210651+00:00"
     }
   ],
   "deliveryStage": "whole-game-local-art-package; user-art-review-pending",
@@ -164,7 +169,7 @@
   "checks": {
     "wholeGame": {
       "file": "records/full-game-art-audit.json",
-      "sha256": "2e3bc0267c596cc63930d56aec99f667dde2826190d1eea5c9dae3d2d927d571",
+      "sha256": "494a377c078c8c56c9947fba61a2c9516260a96e6135554469a17923d7c7a122",
       "passedChecks": 230639,
       "failures": 0,
       "warnings": 0,
@@ -172,7 +177,7 @@
     },
     "references": {
       "file": "docs/IMAGE_REFERENCE_REVIEW.json",
-      "sha256": "162a0c5e0dfab0a55ea07ed02026d2774107520aea425acbb860d1ff2c8bf4e4",
+      "sha256": "99a29824e05a78a5acf72e6e9f566dc8d47e8929fc459abed45679dfb8b66d19",
       "nativeImages": 90,
       "directImageInputOccurrences": 295,
       "matched": 295,
@@ -181,7 +186,7 @@
     },
     "reviewBrowser": {
       "file": "records/art-review-browser-validation.json",
-      "sha256": "b0612497c63116e06f0aa570caa17f0bd96f381064ebef66f5d647932f22e350",
+      "sha256": "1b3ceead52188d9006a12887123874fe03941e82caadce87c7efa730f9c2365f",
       "passedChecks": 17,
       "pageErrors": [],
       "failedRequests": []
@@ -194,7 +199,8 @@
   "resolvedFindings": [
     "Two public reference paths now contain changed bytes; exact existing bundled originals verified by their recorded hashes, with submitted paths preserved.",
     "Two missing external slider source paths resolved by preserving the existing historically declared byte-for-byte copies, with the independent-original limitation disclosed.",
-    "Added a three-step user review route with native-size links, critical state and actual installed-animation samples."
+    "Added a three-step user review route with native-size links, critical state and actual installed-animation samples.",
+    "Art-audit Git field now explicitly null/not checked; actual push state is established separately from origin/main and publication receipt."
   ],
   "evidenceLimitations": [
     "82 historical native generation records do not include separate call receipts. They retain reference paths, order and hashes; this is disclosed rather than invented.",
@@ -205,19 +211,19 @@
   "inputSnapshots": [
     {
       "file": "docs/FULL_GAME_ACCEPTANCE_STATUS.json",
-      "sha256": "92a791947e56e4e03ffb8eae2346648265289e13e6e647566799db934a8050c8"
+      "sha256": "9e1e0c21c2ec48c8ffc8e8dd1beaac25aa266f7560b93d2b97fdce50b34ad4a7"
     },
     {
       "file": "docs/IMAGE_REFERENCE_REVIEW.json",
-      "sha256": "162a0c5e0dfab0a55ea07ed02026d2774107520aea425acbb860d1ff2c8bf4e4"
+      "sha256": "99a29824e05a78a5acf72e6e9f566dc8d47e8929fc459abed45679dfb8b66d19"
     },
     {
       "file": "docs/IMAGE_REFERENCE_REVIEW.md",
-      "sha256": "823e8f840358c37f79f5fb87fc5851c2559448e0e67254c66adfaac73c86f1b1"
+      "sha256": "e322b8b77b9332d5c4014ad0c7121bebc1bf795b98a4cb25f4a555b0a9e7a424"
     },
     {
       "file": "records/current-formal-art-integrity.json",
-      "sha256": "b83eebc080bcb64f6a7d51240728841ae44fb6d329d24c8546f241e2064ba807"
+      "sha256": "425a0a43236cf5659a5a65001ca2268ae472930a2c5efb8f6c42f3550b91a932"
     },
     {
       "file": "records/historical-source-archives.json",
@@ -225,15 +231,15 @@
     },
     {
       "file": "records/art-review-page-inputs.json",
-      "sha256": "c84f9e934dc9e0bb3056edee0218f126450898987f279f8b2641ba4b7aed5cd4"
+      "sha256": "7bcdbb7b482748602a6ad19ac1a63956c6462d72ca88c534045bedcdf005e6e0"
     },
     {
       "file": "records/art-review-browser-validation.json",
-      "sha256": "b0612497c63116e06f0aa570caa17f0bd96f381064ebef66f5d647932f22e350"
+      "sha256": "1b3ceead52188d9006a12887123874fe03941e82caadce87c7efa730f9c2365f"
     },
     {
       "file": "previews/art-review/index.html",
-      "sha256": "38847f19eeebf6c75de6c8c84b7b32f053199475eb656e4c318d1bdaa2860241"
+      "sha256": "004bc797c3104216bb210acdc93ecebdb95845c4d5d65791ddb44da630d51e8f"
     }
   ]
 }
