@@ -294,7 +294,7 @@ def screens():
             'unityStatus':'not-imported','missingArtItems':[],'pendingIntegrationItems':['客户端接入另行开展']})
     save(f'{REC}/screen-entries.json',entries)
     # Contact sheet is a derivative of the five actual full previews.
-    sheet=Image.new('RGB',(1440,810),'#153D35')
+    sheet=Image.new('RGB',(1440,540),'#153D35')
     for i,s in enumerate(IDS):
         small=Image.open(ROOT/f'designs/{s}.png');small.thumbnail((480,270))
         sheet.paste(small,((i%3)*480,(i//3)*270))
