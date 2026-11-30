@@ -1,0 +1,47 @@
+{
+  "operation": "generation with direct image references",
+  "tool": "builtin image_gen.imagegen",
+  "promptFile": "E:\\work\\image\\OpenTTD_UI_20261026_060146\\records\\online-mobile\\online-glyphs.prompt.txt",
+  "transparentBackground": true,
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Tool has no model or quality selector; actual model and quality are undisclosed.",
+  "inputs": [
+    {
+      "order": 1,
+      "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/system-icons.png",
+      "sha256": "20b35d40ccd03ef1d3bb17de11e34e5db1b5c99ed71b520061e1f2d2721745f2",
+      "role": "accepted system icon style/material/proportions",
+      "inputType": "direct image input",
+      "actuallyOpenedBeforeCall": true
+    },
+    {
+      "order": 2,
+      "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/ui-kit.png",
+      "sha256": "7440d509fb2563ed4e855e314ef3e7cbdf99e311aece90a85eb853f88c598da2",
+      "role": "accepted UI kit exact jade/gold/ivory material family",
+      "inputType": "direct image input",
+      "actuallyOpenedBeforeCall": true
+    }
+  ],
+  "referenceCollage": null,
+  "preparedAtUTC": "2026-11-30T03:57:29.697038+00:00",
+  "file": "source-art/online-mobile/online-glyphs.png",
+  "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/online-mobile/online-glyphs.png",
+  "sha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+  "width": 1448,
+  "height": 1086,
+  "format": "PNG",
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "callReceipt": "records/online-mobile/online-glyphs-call-receipt.json",
+  "prompt": "Use case: stylized-concept.\nAsset type: production transparent raster icon atlas for the existing Chinese transport management game 云途万里.\nInput image 1 is the project's accepted system-icons atlas: match its handpainted sculpted shapes, beveled golden edges, luminous deep jade enamel, ivory paper, tiny soft painterly details, rounded chibi proportions, consistent warm upper-left lighting and restrained cloud ornament. Input image 2 is the accepted UI kit: match its exact jade/gold/ivory material family and finish. These are actual style references, not layout templates.\nCreate ONE landscape 4-column by 3-row atlas of exactly twelve isolated icons on a genuinely transparent alpha background. Equal grid cells, each object centered and fully contained, generous transparent margins and gutters, no overlap, no panel or button backgrounds. Make each glyph bold and readable at 32 pixels, with larger detailed source art for clean 256px exports. There must be no letters, no Chinese, no numbers, no ranks baked as numerals.\nExact left-to-right row order:\nRow 1: (1) excellent network: four ascending deep-jade signal bars, warm-gold rims, all four active. (2) medium network: three active amber-gold ascending signal bars and one inactive pale ivory bar, clearly distinguishable from excellent. (3) high latency: one active muted vermilion signal bar, remaining three inactive ivory bars, with a small round gold/ivory clock at lower right. (4) disconnected/reconnecting: broken pale jade signal bars with a clear break gap and two curved vermilion/gold circular reconnect arrows around them.\nRow 2: (5) transport honor medal: a small jade and gold freight wagon with cargo, surrounded by a warm gold laurel medallion, ivory and jade ribbon. (6) revenue honor medal: a gold Chinese square-hole coin in a jade/gold laurel medallion with jade ribbon. (7) contract winner honor medal: ivory paper scroll with vermilion seal in a jade/gold laurel medallion and ribbon. (8) copy invitation: two overlapping small ivory paper scroll sheets with gold curled edges, jade corner accents, no written marks.\nRow 3: (9) first-place miniature rank medallion: a gold star surrounded by gold round laurel, jade ribbon. (10) second-place miniature rank medallion: a silver star surrounded by silver round laurel, jade ribbon. (11) third-place miniature rank medallion: a bronze star surrounded by bronze round laurel, jade ribbon. (12) room host: small rounded gold crown with three points, deep jade enamel and a single pale ivory inset.\nKeep all twelve in the same painted game-art family as input references. Deep jade #164F45, warm gold #B78F49, warm ivory #FFF2D1, muted red #AE493A. No flat vector style, no neon, no photorealism, no excessive particles, no mockup checkerboard, no solid background, no cast shadows outside isolated icons, no text labels, no watermark.\n",
+  "status": "generated-and-opened-for-review",
+  "referenced_image_paths": [
+    "E:/work/image/OpenTTD_UI_20261026_060146/source-art/system-icons.png",
+    "E:/work/image/OpenTTD_UI_20261026_060146/source-art/ui-kit.png"
+  ]
+}

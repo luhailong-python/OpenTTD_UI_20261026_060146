@@ -2,7 +2,7 @@
   "schema": "cloud-route.compact-art-import-index.v1",
   "project": "云途万里",
   "createdAt": "2026-10-29T07:43:31.361339+00:00",
-  "formalPNGCount": 12212,
+  "formalPNGCount": 12289,
   "scope": "Complete formal PNG/import index, including two native brand PNGs and six size exports at canonical branding/yuntu-wanli paths. Includes formal mask/data PNGs; PNG counts are not native painting counts. Superseded non-authoritative shoreline references excluded. Full state/source composition contracts remain in source manifests.",
   "assetManifests": [
     {
@@ -1451,7 +1451,35 @@
     },
     {
       "file": "docs/ASSET_MASTER_MANIFEST.json",
-      "sha256": "6ddb40d060a5c902801482151392e9d810f0c7bc70a2a68fc332f3d9846d3fe6"
+      "sha256": "c27d763f984eafeb5ee7e36705107b3a3205ff4ed61a7e679ad60ee449a00556"
+    },
+    {
+      "file": "docs/asset-online-mobile-manifest.json",
+      "sha256": "8a860a48c5047ca9607a3a44adb00da933acef10c98816fbb0d9f886083fe164"
+    },
+    {
+      "file": "docs/online-mobile-reuse-manifest.json",
+      "sha256": "3903e6647535ae01cfffa7fa6ee1391d184254d763a1e4bcfb09609bd1736d71"
+    },
+    {
+      "file": "assets/online-mobile/201-online-login/manifest.json",
+      "sha256": "6ef1f4a87636f99e2c51f586d7453541c2e042aeb002900e78dc8e50762177ad"
+    },
+    {
+      "file": "assets/online-mobile/202-match-lobby/manifest.json",
+      "sha256": "a69812df5a7bcd70ea80a2e41f6e17f09671916bc54b54edf9e88004069a4476"
+    },
+    {
+      "file": "assets/online-mobile/203-contract-race-hud/manifest.json",
+      "sha256": "935ba5aeb681a73cef6fd61ed34730fef050aba152ad78e22f1be00cc60dd086"
+    },
+    {
+      "file": "assets/online-mobile/204-mobile-build-confirm/manifest.json",
+      "sha256": "636b6ebb245fb0bbacee426c2a1ca2bbe3c752211346b5741b225a1da1a82acc"
+    },
+    {
+      "file": "assets/online-mobile/205-match-settlement/manifest.json",
+      "sha256": "e9051fde4845defd93ce1b2f8a43a344ad979c17c9de8c09c7b4f845e9681784"
     }
   ],
   "generationEvidenceIndex": "records/full-game-art-audit.json",
@@ -419555,6 +419583,2783 @@
       "actualModel": null,
       "actualQuality": null,
       "modelDisclosure": "Actual model/quality were not returned; requested configuration remains separately recorded in native generation evidence."
+    },
+    {
+      "id": "om_204_icon_confirm",
+      "file": "assets/online-mobile/204-mobile-build-confirm/icon-confirm.png",
+      "sha256": "2e0a068aef33e590096cbc63a2a9588f10347a0669cb72636e12ef8099190775",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut atlas cell, trim to alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 224px maximum visible canvas and center on 256x256 transparent RGBA canvas; no new painting",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_icon_cancel",
+      "file": "assets/online-mobile/204-mobile-build-confirm/icon-cancel.png",
+      "sha256": "cc6ee25755437fbed8a8bb696e52b7582720fb0a3ea181f20c47c3e5c7440abc",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut atlas cell, trim to alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 224px maximum visible canvas and center on 256x256 transparent RGBA canvas; no new painting",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_icon_rotate",
+      "file": "assets/online-mobile/204-mobile-build-confirm/icon-rotate.png",
+      "sha256": "084f7daaacffba9188cd6796a3da8e604c2c74b6d74307d3d44fa1057643b797",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut atlas cell, trim to alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 224px maximum visible canvas and center on 256x256 transparent RGBA canvas; no new painting",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_icon_demolish",
+      "file": "assets/online-mobile/204-mobile-build-confirm/icon-demolish.png",
+      "sha256": "793c63fc56d9fabdcfdca69fd94ede6358ab8e9b554c3b49dde4b3120941c5c7",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut atlas cell, trim to alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 224px maximum visible canvas and center on 256x256 transparent RGBA canvas; no new painting",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_icon_camera_reset",
+      "file": "assets/online-mobile/204-mobile-build-confirm/icon-camera-reset.png",
+      "sha256": "e46f1373ffd462b385c00985fdd44d303718e95e0da8d4b32595579c6c96047e",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut atlas cell, trim to alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 224px maximum visible canvas and center on 256x256 transparent RGBA canvas; no new painting",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_icon_wechat",
+      "file": "assets/online-mobile/201-online-login/icon-wechat.png",
+      "sha256": "8c1bbace27cbff91c46581a1e7e010eb7aa60c92381eeb66e05794385a6c4ea6",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut atlas cell, trim to alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 224px maximum visible canvas and center on 256x256 transparent RGBA canvas; no new painting",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_network_excellent",
+      "file": "assets/online-mobile/203-contract-race-hud/network-excellent.png",
+      "sha256": "f1af16a6c6f38d21f258a54e284328266c0cb4a499f2bc5f7765e631eb0bfcf0",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_network_medium",
+      "file": "assets/online-mobile/203-contract-race-hud/network-medium.png",
+      "sha256": "ffe4560264a2c0aa04e7310550f81fdffb136cde2d60e91eb4cfeb9fed714d8f",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_network_high_latency",
+      "file": "assets/online-mobile/203-contract-race-hud/network-high-latency.png",
+      "sha256": "51b14dc1a510ad5cd0d50b6764aa7f1a8a21f91da456848f670bce9c9442c67b",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_network_reconnecting",
+      "file": "assets/online-mobile/203-contract-race-hud/network-reconnecting.png",
+      "sha256": "b40a63d89c21da1d286aafe59b3239bbc76cc6277e1d57095f327c02ddf8c0c7",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_honor_transport",
+      "file": "assets/online-mobile/205-match-settlement/honor-transport.png",
+      "sha256": "8d783cfb664362e2ee02e9d4d10a997414256b544be077d8836d42b484f1a2c1",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_honor_revenue",
+      "file": "assets/online-mobile/205-match-settlement/honor-revenue.png",
+      "sha256": "3ef2a663463f00a6739e46dcd7a677c6e4638035db7b125d41c106dfeb5c41c6",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_honor_contract",
+      "file": "assets/online-mobile/205-match-settlement/honor-contract.png",
+      "sha256": "4076ec40f654337312d20e9a26345b723d52036324cf489183a4f1fed6b58777",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_icon_copy",
+      "file": "assets/online-mobile/202-match-lobby/icon-copy.png",
+      "sha256": "38b37065157163b6960a067fd3c848087f46a8937943e8b6d3c17209a187be82",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_rank_1",
+      "file": "assets/online-mobile/203-contract-race-hud/rank-1.png",
+      "sha256": "9ab86766d171a24a5993a63ef3b73fe9c62ee3a49d71c22967547bbdb212139f",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_rank_2",
+      "file": "assets/online-mobile/203-contract-race-hud/rank-2.png",
+      "sha256": "a1b074f925806351cbad7199b155ed7742f883c0273b2f57140873e8c19832ed",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_rank_3",
+      "file": "assets/online-mobile/203-contract-race-hud/rank-3.png",
+      "sha256": "94710c001fc8f77120ac69a116e40c834610428f9284fef93a147f8425d34a97",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_icon_host",
+      "file": "assets/online-mobile/202-match-lobby/icon-host.png",
+      "sha256": "76e2dc46ca066b8f6f91b9880eab0c02964504feb59c5cc768ab3c880d08e67c",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_plate_square_normal",
+      "file": "assets/online-mobile/204-mobile-build-confirm/plate-square-normal.png",
+      "sha256": "f01a6315a7d484d47a4f88454af01002908ab518290fc7428a6a2a25e93097b2",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut equal atlas cell, trim alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 244px maximum and center on transparent 256x256; no new painting and no anisotropic stretch",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_plate_square_pressed",
+      "file": "assets/online-mobile/204-mobile-build-confirm/plate-square-pressed.png",
+      "sha256": "0bbcb14b517ffd9069c6a7c4155e88e40ab11aab82f2275169e04b06c39376dd",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut equal atlas cell, trim alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 244px maximum and center on transparent 256x256; no new painting and no anisotropic stretch",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_plate_square_disabled",
+      "file": "assets/online-mobile/204-mobile-build-confirm/plate-square-disabled.png",
+      "sha256": "2c8d9503b88d7ce48b78f783c286e46cb0fdc9fcd2adaa9bc1516a233dceb682",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut equal atlas cell, trim alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 244px maximum and center on transparent 256x256; no new painting and no anisotropic stretch",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_plate_square_selected",
+      "file": "assets/online-mobile/204-mobile-build-confirm/plate-square-selected.png",
+      "sha256": "efeee88842084911b8ed90d7e4f990424e29f4e2b128e17c8547799e742ba3fc",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "cut equal atlas cell, trim alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 244px maximum and center on transparent 256x256; no new painting and no anisotropic stretch",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_login_card",
+      "file": "assets/online-mobile/201-online-login/login-card.png",
+      "sha256": "ae6ab67c5702318e41ecece451d33c27220b74e1ce1745c80727403c20ce9ce4",
+      "canvasPx": [
+        760,
+        650
+      ],
+      "anchorFromTopLeftPx": [
+        380.0,
+        325.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        105,
+        109,
+        105,
+        85
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_region_strip",
+      "file": "assets/online-mobile/201-online-login/region-strip.png",
+      "sha256": "508cd8537ecc3506d0349dd77f85e456f8c3d1c81ca636d81e8eaba8e0d37b5b",
+      "canvasPx": [
+        620,
+        80
+      ],
+      "anchorFromTopLeftPx": [
+        310.0,
+        40.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_connection_toast",
+      "file": "assets/online-mobile/201-online-login/connection-toast.png",
+      "sha256": "33177be3a1e1e2ed97cac8de186b129cb4ff386ded1f676fd904799d54f70f84",
+      "canvasPx": [
+        560,
+        88
+      ],
+      "anchorFromTopLeftPx": [
+        280.0,
+        44.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        13,
+        13,
+        13,
+        13
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_button_wechat_normal",
+      "file": "assets/online-mobile/201-online-login/button-wechat-normal.png",
+      "sha256": "d3870fe1ee2f3fd0984f70aae816acbdb0e38588b9713eca4fcf711e9e7a16a2",
+      "canvasPx": [
+        620,
+        128
+      ],
+      "anchorFromTopLeftPx": [
+        310.0,
+        64.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        176,
+        34,
+        84,
+        34
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": "normal",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_button_wechat_pressed",
+      "file": "assets/online-mobile/201-online-login/button-wechat-pressed.png",
+      "sha256": "9ea6af9d2ed5ee2dec4a6d05ba9d6b1b327241967d250688a5c4f7a60a88aa5e",
+      "canvasPx": [
+        620,
+        128
+      ],
+      "anchorFromTopLeftPx": [
+        310.0,
+        64.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        176,
+        34,
+        84,
+        34
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": "pressed",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_button_wechat_disabled",
+      "file": "assets/online-mobile/201-online-login/button-wechat-disabled.png",
+      "sha256": "430926472822b4b8d7ebe668c4de6eaa6d8a5b09ee0f53a31846280b32a8a08d",
+      "canvasPx": [
+        620,
+        128
+      ],
+      "anchorFromTopLeftPx": [
+        310.0,
+        64.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        176,
+        34,
+        84,
+        34
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": "disabled",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_region_smooth",
+      "file": "assets/online-mobile/201-online-login/region-smooth.png",
+      "sha256": "693a601bd1b2df2db4b93bef88dcaf496fb736d016f532b446720dbc3fc059cc",
+      "canvasPx": [
+        128,
+        128
+      ],
+      "anchorFromTopLeftPx": [
+        64.0,
+        64.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": "smooth",
+      "nativeModelGeneration": false,
+      "operation": "等比缩小、透明补边；不新增绘画",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_region_busy",
+      "file": "assets/online-mobile/201-online-login/region-busy.png",
+      "sha256": "2ed115d4d0a2f1c226dc13e2f3451a9eb986dd22102d57b098db577d79b763dd",
+      "canvasPx": [
+        128,
+        128
+      ],
+      "anchorFromTopLeftPx": [
+        64.0,
+        64.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": "busy",
+      "nativeModelGeneration": false,
+      "operation": "等比缩小、透明补边；不新增绘画",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_region_maintenance",
+      "file": "assets/online-mobile/201-online-login/region-maintenance.png",
+      "sha256": "0db5ef150dd1cd8b05a9e262e5706df114a954a3b667a2778a8cb237f1a43bb4",
+      "canvasPx": [
+        128,
+        128
+      ],
+      "anchorFromTopLeftPx": [
+        64.0,
+        64.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": "maintenance",
+      "nativeModelGeneration": false,
+      "operation": "等比缩小、透明补边；不新增绘画",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_button_notice_normal",
+      "file": "assets/online-mobile/201-online-login/button-notice-normal.png",
+      "sha256": "9cf4785e59c56bf18c50ead4f7a71eeb6ac8fb703ef4ac9fc0e5d5b507d97aa9",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": "normal",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_201_button_notice_pressed",
+      "file": "assets/online-mobile/201-online-login/button-notice-pressed.png",
+      "sha256": "1de316bda9971e4da142e7e80a6d29c92782a43a632ee41597db280ef8a86f47",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/201-online-login/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "201-online-login"
+      ],
+      "category": "ui",
+      "state": "pressed",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_mode_unselected",
+      "file": "assets/online-mobile/202-match-lobby/mode-unselected.png",
+      "sha256": "28cf6dedbc24aff65c39304bba9e0c53ea195419ca8fbb139bf9932b67e823fd",
+      "canvasPx": [
+        460,
+        170
+      ],
+      "anchorFromTopLeftPx": [
+        230.0,
+        85.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_mode_selected",
+      "file": "assets/online-mobile/202-match-lobby/mode-selected.png",
+      "sha256": "8b36c3fc436986dcdcc564971062263b2b64b8a7d91531b10fc77046b86933a9",
+      "canvasPx": [
+        460,
+        170
+      ],
+      "anchorFromTopLeftPx": [
+        230.0,
+        85.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_invite_code_input",
+      "file": "assets/online-mobile/202-match-lobby/invite-code-input.png",
+      "sha256": "ddbfb92b6378b3cc4ac7fa6edbecad15c3f6de2211704cff7d6e4e360ecad8e6",
+      "canvasPx": [
+        660,
+        94
+      ],
+      "anchorFromTopLeftPx": [
+        330.0,
+        47.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_invite_code_display",
+      "file": "assets/online-mobile/202-match-lobby/invite-code-display.png",
+      "sha256": "c3cf6c096a6be37d91f03c5444da3fb357727d0747d96adb3257bb879f4d5b5e",
+      "canvasPx": [
+        660,
+        94
+      ],
+      "anchorFromTopLeftPx": [
+        330.0,
+        47.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_seat_empty",
+      "file": "assets/online-mobile/202-match-lobby/seat-empty.png",
+      "sha256": "3f78a170938ad254c30d3db21abf84756c42cf7920b5063d9c997fa516706208",
+      "canvasPx": [
+        238,
+        170
+      ],
+      "anchorFromTopLeftPx": [
+        119.0,
+        85.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_seat_occupied",
+      "file": "assets/online-mobile/202-match-lobby/seat-occupied.png",
+      "sha256": "3f78a170938ad254c30d3db21abf84756c42cf7920b5063d9c997fa516706208",
+      "canvasPx": [
+        238,
+        170
+      ],
+      "anchorFromTopLeftPx": [
+        119.0,
+        85.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_seat_ready",
+      "file": "assets/online-mobile/202-match-lobby/seat-ready.png",
+      "sha256": "20e361a52362aad6c7e74ed1da370b7d877eb3bda6d1c0037b08ba7a5d457064",
+      "canvasPx": [
+        238,
+        170
+      ],
+      "anchorFromTopLeftPx": [
+        119.0,
+        85.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_icon_seat_empty",
+      "file": "assets/online-mobile/202-match-lobby/icon-seat-empty.png",
+      "sha256": "db755794b007bccd6ef808b7a7cd5d7e7ca9a03418732c159f8b6bc25cf1bd4b",
+      "canvasPx": [
+        96,
+        96
+      ],
+      "anchorFromTopLeftPx": [
+        48.0,
+        48.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "逐字节画面复用；PNG重编码，原生96px不升采样",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_icon_seat_occupied",
+      "file": "assets/online-mobile/202-match-lobby/icon-seat-occupied.png",
+      "sha256": "3e895c48f3da60c86af8bf2a5b4090a215945eefd793b8de5f6db0504aeb3a3e",
+      "canvasPx": [
+        96,
+        96
+      ],
+      "anchorFromTopLeftPx": [
+        48.0,
+        48.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "逐字节画面复用；PNG重编码，原生96px不升采样",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_icon_seat_ready",
+      "file": "assets/online-mobile/202-match-lobby/icon-seat-ready.png",
+      "sha256": "def24c0c9e3f56711cff424a708e6e0fa3553552735a69996a7909078ade673b",
+      "canvasPx": [
+        96,
+        96
+      ],
+      "anchorFromTopLeftPx": [
+        48.0,
+        48.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "逐字节画面复用；PNG重编码，原生96px不升采样",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_button_copy_normal",
+      "file": "assets/online-mobile/202-match-lobby/button-copy-normal.png",
+      "sha256": "582a5f9cd6c714d5e982d88988c8986d6a9609486da5e96192f7e7dc7fd2b7c6",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": "normal",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_202_button_copy_pressed",
+      "file": "assets/online-mobile/202-match-lobby/button-copy-pressed.png",
+      "sha256": "9906a1efc8b3707b3182dc71105a711b423ef304059ed2b6390dbf844e58dd20",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/202-match-lobby/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "202-match-lobby"
+      ],
+      "category": "ui",
+      "state": "pressed",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_contract_banner",
+      "file": "assets/online-mobile/203-contract-race-hud/contract-banner.png",
+      "sha256": "cdec43099741d067491a5202a1a5ef3ba3eacc07f43fb93693fec22236b7546f",
+      "canvasPx": [
+        1280,
+        148
+      ],
+      "anchorFromTopLeftPx": [
+        640.0,
+        74.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_cargo_slot",
+      "file": "assets/online-mobile/203-contract-race-hud/cargo-slot.png",
+      "sha256": "cc6da50047ed571e5744103336513a7f6141f293adae59eb8b48e63fc24157a1",
+      "canvasPx": [
+        100,
+        100
+      ],
+      "anchorFromTopLeftPx": [
+        50.0,
+        50.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_progress_slot",
+      "file": "assets/online-mobile/203-contract-race-hud/progress-slot.png",
+      "sha256": "2e0c402c0f90ed607cf5393c77a2e1c33cef1647d51eb233c5db200307ab1ab2",
+      "canvasPx": [
+        520,
+        28
+      ],
+      "anchorFromTopLeftPx": [
+        260.0,
+        14.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_progress_fill",
+      "file": "assets/online-mobile/203-contract-race-hud/progress-fill.png",
+      "sha256": "369f641e7f0d2bb55308aee53b52eb9ddf928d8dd20df0160ff5cf096fffd932",
+      "canvasPx": [
+        520,
+        28
+      ],
+      "anchorFromTopLeftPx": [
+        260.0,
+        14.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_mini_ranking_row",
+      "file": "assets/online-mobile/203-contract-race-hud/mini-ranking-row.png",
+      "sha256": "f6ea48ce2ee54466f33d48109437a6045f590e063e59372aa0c6cabb010afa65",
+      "canvasPx": [
+        570,
+        64
+      ],
+      "anchorFromTopLeftPx": [
+        285.0,
+        32.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_network_health_plate",
+      "file": "assets/online-mobile/203-contract-race-hud/network-health-plate.png",
+      "sha256": "565ad8f22009060b6e092e9240223b80a01e9c554b6f326e64fa5037a0152fb5",
+      "canvasPx": [
+        265,
+        130
+      ],
+      "anchorFromTopLeftPx": [
+        132.5,
+        65.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_arrow_expand",
+      "file": "assets/online-mobile/203-contract-race-hud/arrow-expand.png",
+      "sha256": "b55f4f909a097aadbe4ff94a9c6f24090b99aaca2f109db7c5621cf9247f3515",
+      "canvasPx": [
+        96,
+        96
+      ],
+      "anchorFromTopLeftPx": [
+        48.0,
+        48.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "原尺寸透明位图复用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_203_arrow_collapse",
+      "file": "assets/online-mobile/203-contract-race-hud/arrow-collapse.png",
+      "sha256": "3a89889aaefba9e4dee150dba0551c78abbfd2ac58ffe69a1d007d58a5c06325",
+      "canvasPx": [
+        96,
+        96
+      ],
+      "anchorFromTopLeftPx": [
+        48.0,
+        48.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/203-contract-race-hud/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "203-contract-race-hud"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "原尺寸透明位图复用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_build_floating_bar",
+      "file": "assets/online-mobile/204-mobile-build-confirm/build-floating-bar.png",
+      "sha256": "5e7d631e57eaf682de7d984df53d241c96f8a9d84a190997541564abc4faf1db",
+      "canvasPx": [
+        1280,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        640.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_estimated_cost_label",
+      "file": "assets/online-mobile/204-mobile-build-confirm/estimated-cost-label.png",
+      "sha256": "d063ab0ff012adbfcdad2b6baa246d5dbf530a33fff2e63d00ce857989f0fdf0",
+      "canvasPx": [
+        500,
+        80
+      ],
+      "anchorFromTopLeftPx": [
+        250.0,
+        40.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_confirm_normal",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-confirm-normal.png",
+      "sha256": "e8711e251ec39ce79020fbffc0439f731b9f8d66cb759180ddf9352b43fa58d3",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "normal",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_confirm_pressed",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-confirm-pressed.png",
+      "sha256": "8b84082afbf716780d96be7b657986c37f3fbbe32853d23e5d97eb0ccb835ced",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "pressed",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_confirm_disabled",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-confirm-disabled.png",
+      "sha256": "d4a6d38ea03c98a6a2caa66886aa6db84e081962d6e6e38d723c4a5950ed3cf8",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "disabled",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_cancel_normal",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-cancel-normal.png",
+      "sha256": "4e6f29a0206c9a95399afe50f1a23f5246a5e6db9605ee041f154bf283750f5e",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "normal",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_cancel_pressed",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-cancel-pressed.png",
+      "sha256": "afb98f472533995369882f045b484d75970a7fb9a4804380b3e53b7a149bd446",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "pressed",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_cancel_disabled",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-cancel-disabled.png",
+      "sha256": "985438cf05c874653e8f0177e095cc009df0b8946bfd325c81869f43c1ea6069",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "disabled",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_rotate_normal",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-rotate-normal.png",
+      "sha256": "b4fddea79ed785b1ecbd72fc8d5e2c1011fa7f311da394652eef9af6bbdee872",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "normal",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_rotate_pressed",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-rotate-pressed.png",
+      "sha256": "e1d90c189ca3e4c141b8de89666c42e41044e6c98694d86d1f309e68a9955ef1",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "pressed",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_rotate_disabled",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-rotate-disabled.png",
+      "sha256": "957685cac3e12862bbdb7ff7faf3ee0f4c5b7d8d57278eeaa0a79610ff647c8f",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "disabled",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_demolish_normal",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-demolish-normal.png",
+      "sha256": "aeae8e91c2fd540e0e9b1ec182a2be8b648c664f930671df20695c8cd890c551",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "normal",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_demolish_pressed",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-demolish-pressed.png",
+      "sha256": "e7e79ab934e02d27fe24c7350963170d90b9c533c3af95148444ce95b071410c",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "pressed",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_demolish_disabled",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-demolish-disabled.png",
+      "sha256": "b79a91a8d3ddc81d4e308c16085e0d22666ab91523b043fe8ff465a6ff595abc",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "disabled",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_demolish_selected",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-demolish-selected.png",
+      "sha256": "de62f7a39113359bd0cbf3436c6a9a608cd3b30357300d85e09eca4026f86ffd",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "selected",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_camera_reset_normal",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-camera-reset-normal.png",
+      "sha256": "a2bd53277d3cc13f5df10fba3081c069fce537b8a71de55670048751bdbf65a4",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "normal",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_camera_reset_pressed",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-camera-reset-pressed.png",
+      "sha256": "9a9a928610c6374fe00b154d135113ee7b8d8a0e45f95ac6683551602f7897cd",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "pressed",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_204_button_camera_reset_disabled",
+      "file": "assets/online-mobile/204-mobile-build-confirm/button-camera-reset-disabled.png",
+      "sha256": "54f1036f768cbaea0950d922ac3b4b82a5d0f61ab4a372f9cb5a5431527cb79b",
+      "canvasPx": [
+        256,
+        256
+      ],
+      "anchorFromTopLeftPx": [
+        128.0,
+        128.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/204-mobile-build-confirm/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "204-mobile-build-confirm"
+      ],
+      "category": "ui",
+      "state": "disabled",
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_winner_banner",
+      "file": "assets/online-mobile/205-match-settlement/winner-banner.png",
+      "sha256": "c6644a48fb013daf067b4d4f0bb1d6b5a3bc6893c9c87b6f8d1cca4feb14100a",
+      "canvasPx": [
+        1000,
+        152
+      ],
+      "anchorFromTopLeftPx": [
+        500.0,
+        76.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        84,
+        34,
+        84,
+        34
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_settlement_panel",
+      "file": "assets/online-mobile/205-match-settlement/settlement-panel.png",
+      "sha256": "a2c83e9c7a80d418e2a30e8dcb79f813fdd274e8c4771d5646b9381a6847420a",
+      "canvasPx": [
+        1720,
+        880
+      ],
+      "anchorFromTopLeftPx": [
+        860.0,
+        440.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        112,
+        116,
+        112,
+        90
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_ranking_row_champion",
+      "file": "assets/online-mobile/205-match-settlement/ranking-row-champion.png",
+      "sha256": "03be66a7e9dbc98c713e49770af8d50b4070d69ad3aa0bae7b215faaf896b45a",
+      "canvasPx": [
+        1470,
+        112
+      ],
+      "anchorFromTopLeftPx": [
+        735.0,
+        56.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_ranking_row_normal",
+      "file": "assets/online-mobile/205-match-settlement/ranking-row-normal.png",
+      "sha256": "b4090997b5226fce8264db7d37feb97b9a7f9bfe7f04b94d665beb03ecd74169",
+      "canvasPx": [
+        1470,
+        102
+      ],
+      "anchorFromTopLeftPx": [
+        735.0,
+        51.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_season_progress_slot",
+      "file": "assets/online-mobile/205-match-settlement/season-progress-slot.png",
+      "sha256": "59989291567bde9baae45f19ff6d6d52561f71b0ac92978e689a3f25106f626b",
+      "canvasPx": [
+        560,
+        30
+      ],
+      "anchorFromTopLeftPx": [
+        280.0,
+        15.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
+    },
+    {
+      "id": "om_205_season_progress_fill",
+      "file": "assets/online-mobile/205-match-settlement/season-progress-fill.png",
+      "sha256": "b104ccdc9c359c77d2e7ef3abf1fd8a7e4266f62a236ebb21b8fc1272f5565a1",
+      "canvasPx": [
+        560,
+        30
+      ],
+      "anchorFromTopLeftPx": [
+        280.0,
+        15.0
+      ],
+      "pivotUnity": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "sourceManifest": "docs/asset-online-mobile-manifest.json",
+      "additionalManifestReferences": [
+        "assets/online-mobile/205-match-settlement/manifest.json"
+      ],
+      "sourceRequirementIds": [
+        "205-match-settlement"
+      ],
+      "category": "ui",
+      "state": null,
+      "nativeModelGeneration": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "userArtAccepted": false,
+      "unityValidated": false
     }
-  ]
+  ],
+  "onlineMobileSupplement": {
+    "formalPNGCount": 77,
+    "screens": 5,
+    "date": "2026-11-30"
+  }
 }

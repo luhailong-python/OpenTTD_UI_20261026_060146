@@ -1,0 +1,50 @@
+{
+  "tool": "builtin image_gen.imagegen",
+  "requestedAt": "2026-11-30T03:54:38.678563+00:00",
+  "status": "completed",
+  "promptFile": "E:\\work\\image\\OpenTTD_UI_20261026_060146\\records\\online-mobile\\mobile-glyphs.prompt.txt",
+  "promptSha256": "a4d13aee8e6dc67bb6ef4cd1be2c650d437704ea6c86c39a538d3f471ed9e531",
+  "referenced_image_paths": [
+    "E:/work/image/OpenTTD_UI_20261026_060146/source-art/system-icons.png",
+    "E:/work/image/OpenTTD_UI_20261026_060146/source-art/ui-kit.png"
+  ],
+  "inputs": [
+    {
+      "order": 1,
+      "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/system-icons.png",
+      "sha256": "20b35d40ccd03ef1d3bb17de11e34e5db1b5c99ed71b520061e1f2d2721745f2",
+      "role": "direct input: accepted icon painting, materials, silhouette",
+      "actuallyOpenedBeforeCall": true
+    },
+    {
+      "order": 2,
+      "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/ui-kit.png",
+      "sha256": "7440d509fb2563ed4e855e314ef3e7cbdf99e311aece90a85eb853f88c598da2",
+      "role": "direct input: accepted UI jade/gold/ivory palette and edge treatment",
+      "actuallyOpenedBeforeCall": true
+    }
+  ],
+  "transparent_background": true,
+  "actualModel": null,
+  "actualQuality": null,
+  "actualModelQualityReason": "Tool does not expose a model/quality selector or actual model identity.",
+  "completedAt": "2026-11-30T03:58:06.565016+00:00",
+  "outputFile": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/online-mobile/mobile-glyphs.png",
+  "nativeFile": "C:/Users/luyua/.codex/generated_images/01a22a94-adec-7d11-86aa-8397d21ddaea/exec-e67a602e-8917-49a5-b43c-a323ecb8443d.png",
+  "outputSha256": "b11b3fe0c3dd02714348adcfed901968bd247d20b4a47435adda420cf68d6df8",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "nativeMode": "RGBA",
+  "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22a94-adec-7d11-86aa-8397d21ddaea as C:\\Users\\luyua\\.codex\\generated_images\\01a22a94-adec-7d11-86aa-8397d21ddaea\\exec-e67a602e-8917-49a5-b43c-a323ecb8443d.png by default.",
+  "actualPrompt": "Use case: stylized-concept\nAsset type: transparent painted game UI glyph atlas for 云途万里, a Daoist chibi transport management game.\nInput images, in order: Image 1 is the existing accepted system-icons.png painting reference: follow its hand-painted jade enamel, ivory highlights, warm gold raised edges, rounded readable silhouettes and subtle paper/painterly detail exactly. Image 2 is the existing accepted ui-kit.png material and color reference: use the identical deep jade #164F45, warm gold #B78F49, warm ivory #FFF2D1; tiny restrained auspicious cloud details only.\nPrimary request: draw ONE clean sprite-sheet atlas containing exactly SIX isolated functional glyphs in a strict 3-column by 2-row grid on a genuinely transparent alpha background. Each cell is square, equal size; icon centers at (1/6,1/4), (1/2,1/4), (5/6,1/4), (1/6,3/4), (1/2,3/4), (5/6,3/4). Leave generous transparent gutters and at least 15 percent transparent margin around each glyph. Keep icon scale and gold edge thickness consistent.\nTop row, left to right: 1 a strong jade green confirmation check mark outlined in warm gold; 2 a warm muted vermilion red cancellation X outlined in warm gold; 3 a jade clockwise curved rotation arrow outlined in warm gold.\nBottom row, left to right: 4 one small construction/demolition hammer with jade handle and warm gold head, recognizable simple compact silhouette; 5 jade and ivory camera body with a clear circular reset arrow in warm gold around it, suitable camera-reset symbol; 6 the WeChat symbol, two overlapping softly rounded ivory and jade speech bubbles with tiny contrasting dot eyes, recognizable paired chat bubbles without letters.\nStyle: match the supplied existing game art; soft detailed hand-painted dimensional raster sprites, NOT flat vector, NOT glossy modern mobile UI, NOT pixel art. Maintain clear silhouettes at 64 pixels. Front view nearly orthographic; gentle upper-left light, restrained soft self shading; use existing reference gold edge treatment.\nConstraints: ONLY the six glyphs; NO button backplates, NO frames around individual cells, NO canvas or card backgrounds, NO captions, NO text, NO letters, NO numerals, NO watermarks, NO drop shadows outside glyphs, NO extra objects. Background must contain real alpha transparency, never a baked checkerboard. Preserve all six glyphs completely within their cells. Wide 3:2 atlas composition; target 1536x1024 or higher equivalent ratio.",
+  "actualPromptSha256": "e4c3264feff6a78e1f9f83681dd91e30a36f5aae9c8e579ac3a424bb8ccb3500",
+  "promptFileToCallNormalization": "The saved UTF-8 prompt file has a final LF; the tool argument omitted that final LF and otherwise used this exact actualPrompt.",
+  "review": {
+    "atlasActualOpened": true,
+    "cropActualReview": "records/online-mobile/mobile-glyphs-crops-review.jpg",
+    "passed": true,
+    "basis": "All six glyphs complete, isolated; ivory/jade/gold/cloud style follows both direct inputs; exports 256x256 genuine alpha; no text."
+  }
+}

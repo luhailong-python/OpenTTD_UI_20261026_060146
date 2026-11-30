@@ -1,0 +1,1143 @@
+{
+  "screenId": "202-match-lobby",
+  "borderOrder": "Left, Bottom, Right, Top",
+  "pivotCoordinateSystem": "Unity bottom-left normalized",
+  "assets": [
+    {
+      "id": "om_202_icon_copy",
+      "file": "assets/online-mobile/202-match-lobby/icon-copy.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "38b37065157163b6960a067fd3c848087f46a8937943e8b6d3c17209a187be82",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/online-mobile/online-glyphs.png",
+          "sha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "source-art/online-mobile/online-glyphs.png",
+      "sourceSha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "sourceCropRecord": "records/online-mobile/online-glyphs-crops.json",
+      "cropXYXY": [
+        1086,
+        350,
+        1448,
+        710
+      ],
+      "sourceGenerationRecord": "source-art/online-mobile/online-glyphs.png.generation.json",
+      "screenId": "202-match-lobby"
+    },
+    {
+      "id": "om_202_icon_host",
+      "file": "assets/online-mobile/202-match-lobby/icon-host.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "76e2dc46ca066b8f6f91b9880eab0c02964504feb59c5cc768ab3c880d08e67c",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/online-mobile/online-glyphs.png",
+          "sha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "source-art/online-mobile/online-glyphs.png",
+      "sourceSha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "sourceCropRecord": "records/online-mobile/online-glyphs-crops.json",
+      "cropXYXY": [
+        1086,
+        710,
+        1448,
+        1086
+      ],
+      "sourceGenerationRecord": "source-art/online-mobile/online-glyphs.png.generation.json",
+      "screenId": "202-match-lobby"
+    },
+    {
+      "id": "om_202_mode_unselected",
+      "file": "assets/online-mobile/202-match-lobby/mode-unselected.png",
+      "width": 460,
+      "height": 170,
+      "border": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "28cf6dedbc24aff65c39304bba9e0c53ea195419ca8fbb139bf9932b67e823fd",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row.png",
+      "sourceSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "reuses": "reference-row",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_202_mode_selected",
+      "file": "assets/online-mobile/202-match-lobby/mode-selected.png",
+      "width": 460,
+      "height": 170,
+      "border": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "8b36c3fc436986dcdcc564971062263b2b64b8a7d91531b10fc77046b86933a9",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row-selected.png",
+          "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row-selected.png",
+      "sourceSha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "reuses": "reference-row-selected",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_202_invite_code_input",
+      "file": "assets/online-mobile/202-match-lobby/invite-code-input.png",
+      "width": 660,
+      "height": 94,
+      "border": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "ddbfb92b6378b3cc4ac7fa6edbecad15c3f6de2211704cff7d6e4e360ecad8e6",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-input.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-input.png",
+      "sourceSha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "reuses": "reference-input",
+      "sourceBorder": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_202_invite_code_display",
+      "file": "assets/online-mobile/202-match-lobby/invite-code-display.png",
+      "width": 660,
+      "height": 94,
+      "border": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "c3cf6c096a6be37d91f03c5444da3fb357727d0747d96adb3257bb879f4d5b5e",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row.png",
+      "sourceSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "reuses": "reference-row",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 0.6962962962962963
+    },
+    {
+      "id": "om_202_seat_empty",
+      "file": "assets/online-mobile/202-match-lobby/seat-empty.png",
+      "width": 238,
+      "height": 170,
+      "border": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "3f78a170938ad254c30d3db21abf84756c42cf7920b5063d9c997fa516706208",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row.png",
+      "sourceSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "reuses": "reference-row",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_202_seat_occupied",
+      "file": "assets/online-mobile/202-match-lobby/seat-occupied.png",
+      "width": 238,
+      "height": 170,
+      "border": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "3f78a170938ad254c30d3db21abf84756c42cf7920b5063d9c997fa516706208",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row.png",
+      "sourceSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "reuses": "reference-row",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_202_seat_ready",
+      "file": "assets/online-mobile/202-match-lobby/seat-ready.png",
+      "width": 238,
+      "height": 170,
+      "border": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "20e361a52362aad6c7e74ed1da370b7d877eb3bda6d1c0037b08ba7a5d457064",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row-selected.png",
+          "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row-selected.png",
+      "sourceSha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "reuses": "reference-row-selected",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_202_icon_seat_empty",
+      "file": "assets/online-mobile/202-match-lobby/icon-seat-empty.png",
+      "width": 96,
+      "height": 96,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "db755794b007bccd6ef808b7a7cd5d7e7ca9a03418732c159f8b6bc25cf1bd4b",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "逐字节画面复用；PNG重编码，原生96px不升采样",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/micro-ui/SPR_JOIN.png",
+          "sha256": "db755794b007bccd6ef808b7a7cd5d7e7ca9a03418732c159f8b6bc25cf1bd4b",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/micro-ui/SPR_JOIN.png",
+      "sourceSha256": "db755794b007bccd6ef808b7a7cd5d7e7ca9a03418732c159f8b6bc25cf1bd4b",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby"
+    },
+    {
+      "id": "om_202_icon_seat_occupied",
+      "file": "assets/online-mobile/202-match-lobby/icon-seat-occupied.png",
+      "width": 96,
+      "height": 96,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "3e895c48f3da60c86af8bf2a5b4090a215945eefd793b8de5f6db0504aeb3a3e",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "逐字节画面复用；PNG重编码，原生96px不升采样",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/micro-ui/SPR_CHAT.png",
+          "sha256": "3e895c48f3da60c86af8bf2a5b4090a215945eefd793b8de5f6db0504aeb3a3e",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/micro-ui/SPR_CHAT.png",
+      "sourceSha256": "3e895c48f3da60c86af8bf2a5b4090a215945eefd793b8de5f6db0504aeb3a3e",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby"
+    },
+    {
+      "id": "om_202_icon_seat_ready",
+      "file": "assets/online-mobile/202-match-lobby/icon-seat-ready.png",
+      "width": 96,
+      "height": 96,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "def24c0c9e3f56711cff424a708e6e0fa3553552735a69996a7909078ade673b",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "逐字节画面复用；PNG重编码，原生96px不升采样",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/micro-ui/SPR_PLAYER_SELF.png",
+          "sha256": "def24c0c9e3f56711cff424a708e6e0fa3553552735a69996a7909078ade673b",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/micro-ui/SPR_PLAYER_SELF.png",
+      "sourceSha256": "def24c0c9e3f56711cff424a708e6e0fa3553552735a69996a7909078ade673b",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby"
+    },
+    {
+      "id": "om_202_button_copy_normal",
+      "file": "assets/online-mobile/202-match-lobby/button-copy-normal.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "582a5f9cd6c714d5e982d88988c8986d6a9609486da5e96192f7e7dc7fd2b7c6",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/204-mobile-build-confirm/plate-square-normal.png",
+          "sha256": "f01a6315a7d484d47a4f88454af01002908ab518290fc7428a6a2a25e93097b2",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        },
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/202-match-lobby/icon-copy.png",
+          "sha256": "38b37065157163b6960a067fd3c848087f46a8937943e8b6d3c17209a187be82",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/online-mobile/204-mobile-build-confirm/plate-square-normal.png",
+      "sourceSha256": "f01a6315a7d484d47a4f88454af01002908ab518290fc7428a6a2a25e93097b2",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "stateFamily": "copy",
+      "state": "normal",
+      "borderNote": "Icon baked as fixed glyph; display square as Simple. Backplate source has its own sliced metadata."
+    },
+    {
+      "id": "om_202_button_copy_pressed",
+      "file": "assets/online-mobile/202-match-lobby/button-copy-pressed.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "9906a1efc8b3707b3182dc71105a711b423ef304059ed2b6390dbf844e58dd20",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/204-mobile-build-confirm/plate-square-pressed.png",
+          "sha256": "0bbcb14b517ffd9069c6a7c4155e88e40ab11aab82f2275169e04b06c39376dd",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        },
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/202-match-lobby/icon-copy.png",
+          "sha256": "38b37065157163b6960a067fd3c848087f46a8937943e8b6d3c17209a187be82",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/online-mobile/204-mobile-build-confirm/plate-square-pressed.png",
+      "sourceSha256": "0bbcb14b517ffd9069c6a7c4155e88e40ab11aab82f2275169e04b06c39376dd",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "202-match-lobby",
+      "stateFamily": "copy",
+      "state": "pressed",
+      "borderNote": "Icon baked as fixed glyph; display square as Simple. Backplate source has its own sliced metadata."
+    }
+  ],
+  "reusedControls": [
+    {
+      "label": "快速匹配",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    },
+    {
+      "label": "创建房间",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    },
+    {
+      "label": "准备就绪",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    },
+    {
+      "label": "开始对局",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    },
+    {
+      "label": "加入好友房",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    }
+  ],
+  "dynamicTextPolicy": "玩家名、公司名、邀请码、金额、运量、倒计时、名次和积分变化均为文字层；正式PNG没有这些文字。"
+}

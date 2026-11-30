@@ -6,6 +6,8 @@
 
 ## 查看交付
 
+- [201–205 联机与触控新增美术](docs/ONLINE_MOBILE_DELIVERY.md)：五张整屏、正式透明切图、Border/Pivot、按钮复用及逐图参考清单。
+
 - [最短整款美术审阅入口](previews/art-review/index.html)：三步查看主视觉、游戏视角和关键状态；[逐图实际参考核查](docs/IMAGE_REFERENCE_REVIEW.md)列出真实输入绝对路径、用途与结果。当前为整款美术本地检查包，用户审美待确认。
 - [整套本地预览](index.html)：界面筛选、原尺寸整屏、227个状态预览、关联流程跳转。
 - [正式品牌专页](previews/branding/index.html) · [Logo 包与来源](branding/yuntu-wanli/README.md) · [品牌整合说明](docs/BRAND_INTEGRATION_DELIVERY.md)：透明主标、独立图标、派生尺寸与使用约束，8件正式PNG的参数见[品牌资源清单](docs/asset-branding-manifest.json)。

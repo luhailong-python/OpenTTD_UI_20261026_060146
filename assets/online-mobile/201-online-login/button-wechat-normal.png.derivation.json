@@ -1,0 +1,53 @@
+{
+  "id": "om_201_button_wechat_normal",
+  "file": "assets/online-mobile/201-online-login/button-wechat-normal.png",
+  "width": 620,
+  "height": 128,
+  "border": [
+    176,
+    34,
+    84,
+    34
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "sha256": "d3870fe1ee2f3fd0984f70aae816acbdb0e38588b9713eca4fcf711e9e7a16a2",
+  "alphaMin": 0,
+  "alphaMax": 255,
+  "spriteType": "Sliced",
+  "textureType": "Sprite (2D and UI)",
+  "spriteMode": "Single",
+  "pixelsPerUnit": 100,
+  "mipMaps": false,
+  "filterMode": "Bilinear",
+  "alphaIsTransparency": true,
+  "dynamicTextBaked": false,
+  "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+  "references": [
+    {
+      "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/button_primary_normal.png",
+      "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+      "purpose": "实际位图输入；裁切/九宫格/等比合成",
+      "inputType": "direct-raster-input"
+    },
+    {
+      "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/201-online-login/icon-wechat.png",
+      "sha256": "8c1bbace27cbff91c46581a1e7e010eb7aa60c92381eeb66e05794385a6c4ea6",
+      "purpose": "实际位图输入；裁切/九宫格/等比合成",
+      "inputType": "direct-raster-input"
+    }
+  ],
+  "referenceCollage": null,
+  "source": "assets/common/button_primary_normal.png",
+  "sourceSha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+  "userArtAccepted": false,
+  "unityValidated": false,
+  "screenId": "201-online-login",
+  "stateFamily": "wechat-login",
+  "state": "normal",
+  "stretchAxis": "horizontal-only",
+  "fixedHeight": 128,
+  "borderNote": "Left176 protects the WeChat glyph from horizontal stretch; keep native128px height or scale uniformly."
+}

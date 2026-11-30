@@ -1,0 +1,71 @@
+{
+  "scope": "201–205 art-only supplement",
+  "reviewedAt": "2026-11-30T05:33:19.536558+00:00",
+  "reviewMethod": "Primary artist and independent review agent actually opened all five final previews, all three native masters and exported glyph/state composites.",
+  "localVisualReviewPassed": true,
+  "userArtAccepted": false,
+  "unityValidated": false,
+  "screens": [
+    {
+      "file": "designs/201-online-login.png",
+      "sha256": "6333ddbfd329cb161023199d3517aa90dbb4233e474ea9ff3e58924477c5f83d",
+      "passed": true
+    },
+    {
+      "file": "designs/202-match-lobby.png",
+      "sha256": "c737b07aa8c7e04bd8a8e374c772838d3c85200fba9ea80a8bac66c8f8f7de28",
+      "passed": true
+    },
+    {
+      "file": "designs/203-contract-race-hud.png",
+      "sha256": "3054ded922c8582c6286b481da50156c6098e1519af44087972e96c97ca34698",
+      "passed": true
+    },
+    {
+      "file": "designs/204-mobile-build-confirm.png",
+      "sha256": "e89a3bcdf56e1ccb13ea6a08120870a110db4353858b604b8a7dcbba6e802a30",
+      "passed": true
+    },
+    {
+      "file": "designs/205-match-settlement.png",
+      "sha256": "70ecc590bf10cbb943cc29f51eb8dc301d02a679ab3516e46e36e9490371a3b1",
+      "passed": true
+    }
+  ],
+  "basis": [
+    "Existing deep jade, warm gold, ivory paper, cloud motifs and supplied project fonts retained.",
+    "Original 149 previews and common PNG bytes were not altered.",
+    "Login copy, lobby actions and settlement footer now sit fully inside the panel paper.",
+    "Network label has a paper plate and jade text; wood cargo matches its contract sample.",
+    "New square controls preserve compact cloud corners; normal/pressed/disabled and demolition-selected states are distinguishable.",
+    "Dynamic names, room code, values, timer, rank numbers and button labels are separate layout text.",
+    "Gold/silver/bronze rank icons contain no baked numerals; honor symbols distinguish transport, revenue and contract.",
+    "All 77 formal assets have actual alpha and per-file border/pivot/source metadata."
+  ],
+  "correctionsBeforeFinal": [
+    "Increased login/main lobby/settlement panel height to avoid text and controls crossing lower trim.",
+    "Replaced stretched horizontal cloud backplates with newly painted square family based on actual project image inputs.",
+    "Protected WeChat glyph from horizontal slicing with Left Border176 and fixed-height note.",
+    "Replaced unsupported title middle-dot glyph with Chinese comma."
+  ],
+  "artworkSources": [
+    {
+      "file": "source-art/online-mobile/mobile-glyphs.png",
+      "sha256": "b11b3fe0c3dd02714348adcfed901968bd247d20b4a47435adda420cf68d6df8",
+      "generationRecord": "source-art/online-mobile/mobile-glyphs.png.generation.json"
+    },
+    {
+      "file": "source-art/online-mobile/online-glyphs.png",
+      "sha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+      "generationRecord": "source-art/online-mobile/online-glyphs.png.generation.json"
+    },
+    {
+      "file": "source-art/online-mobile/square-plates.png",
+      "sha256": "63d6547d142bdc64c384f19e1342ea759705fce98e7111dbb88bcf80dd47676d",
+      "generationRecord": "source-art/online-mobile/square-plates.png.generation.json"
+    }
+  ],
+  "referenceList": "docs/ONLINE_MOBILE_REFERENCES.md",
+  "resourceReview": "records/online-mobile/resource-review.json",
+  "noGameCodeOrCompilation": true
+}

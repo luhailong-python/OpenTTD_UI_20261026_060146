@@ -1,0 +1,782 @@
+{
+  "screenId": "201-online-login",
+  "borderOrder": "Left, Bottom, Right, Top",
+  "pivotCoordinateSystem": "Unity bottom-left normalized",
+  "assets": [
+    {
+      "id": "om_201_icon_wechat",
+      "file": "assets/online-mobile/201-online-login/icon-wechat.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "8c1bbace27cbff91c46581a1e7e010eb7aa60c92381eeb66e05794385a6c4ea6",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "cut atlas cell, trim to alpha>=8 bounding box plus 4px padding (alpha values unchanged), proportional LANCZOS downsample to 224px maximum visible canvas and center on 256x256 transparent RGBA canvas; no new painting",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/online-mobile/mobile-glyphs.png",
+          "sha256": "b11b3fe0c3dd02714348adcfed901968bd247d20b4a47435adda420cf68d6df8",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "source-art/online-mobile/mobile-glyphs.png",
+      "sourceSha256": "b11b3fe0c3dd02714348adcfed901968bd247d20b4a47435adda420cf68d6df8",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "sourceCropRecord": "records/online-mobile/mobile-glyphs-crops.json",
+      "cropXYXY": [
+        1069,
+        597,
+        1469,
+        933
+      ],
+      "sourceGenerationRecord": "records/online-mobile/mobile-glyphs-call.json",
+      "screenId": "201-online-login"
+    },
+    {
+      "id": "om_201_login_card",
+      "file": "assets/online-mobile/201-online-login/login-card.png",
+      "width": 760,
+      "height": 650,
+      "border": [
+        105,
+        109,
+        105,
+        85
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "ae6ab67c5702318e41ecece451d33c27220b74e1ce1745c80727403c20ce9ce4",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/panel_main.png",
+          "sha256": "447958bad8f22f19d6926f86bab378125786ac7c492147f122d371c3beefe85f",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/panel_main.png",
+      "sourceSha256": "447958bad8f22f19d6926f86bab378125786ac7c492147f122d371c3beefe85f",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "reuses": "panel_main",
+      "sourceBorder": [
+        112,
+        116,
+        112,
+        90
+      ],
+      "sourceCornerScale": 0.9461426491994177
+    },
+    {
+      "id": "om_201_region_strip",
+      "file": "assets/online-mobile/201-online-login/region-strip.png",
+      "width": 620,
+      "height": 80,
+      "border": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "508cd8537ecc3506d0349dd77f85e456f8c3d1c81ca636d81e8eaba8e0d37b5b",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-input.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-input.png",
+      "sourceSha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "reuses": "reference-input",
+      "sourceBorder": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_201_connection_toast",
+      "file": "assets/online-mobile/201-online-login/connection-toast.png",
+      "width": 560,
+      "height": 88,
+      "border": [
+        13,
+        13,
+        13,
+        13
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "33177be3a1e1e2ed97cac8de186b129cb4ff386ded1f676fd904799d54f70f84",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row.png",
+      "sourceSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "reuses": "reference-row",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 0.6518518518518519
+    },
+    {
+      "id": "om_201_button_wechat_normal",
+      "file": "assets/online-mobile/201-online-login/button-wechat-normal.png",
+      "width": 620,
+      "height": 128,
+      "border": [
+        176,
+        34,
+        84,
+        34
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "d3870fe1ee2f3fd0984f70aae816acbdb0e38588b9713eca4fcf711e9e7a16a2",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        },
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/201-online-login/icon-wechat.png",
+          "sha256": "8c1bbace27cbff91c46581a1e7e010eb7aa60c92381eeb66e05794385a6c4ea6",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/button_primary_normal.png",
+      "sourceSha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "stateFamily": "wechat-login",
+      "state": "normal",
+      "stretchAxis": "horizontal-only",
+      "fixedHeight": 128,
+      "borderNote": "Left176 protects the WeChat glyph from horizontal stretch; keep native128px height or scale uniformly."
+    },
+    {
+      "id": "om_201_button_wechat_pressed",
+      "file": "assets/online-mobile/201-online-login/button-wechat-pressed.png",
+      "width": 620,
+      "height": 128,
+      "border": [
+        176,
+        34,
+        84,
+        34
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "9ea6af9d2ed5ee2dec4a6d05ba9d6b1b327241967d250688a5c4f7a60a88aa5e",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        },
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/201-online-login/icon-wechat.png",
+          "sha256": "8c1bbace27cbff91c46581a1e7e010eb7aa60c92381eeb66e05794385a6c4ea6",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/button_primary_pressed.png",
+      "sourceSha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "stateFamily": "wechat-login",
+      "state": "pressed",
+      "stretchAxis": "horizontal-only",
+      "fixedHeight": 128,
+      "borderNote": "Left176 protects the WeChat glyph from horizontal stretch; keep native128px height or scale uniformly."
+    },
+    {
+      "id": "om_201_button_wechat_disabled",
+      "file": "assets/online-mobile/201-online-login/button-wechat-disabled.png",
+      "width": 620,
+      "height": 128,
+      "border": [
+        176,
+        34,
+        84,
+        34
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "430926472822b4b8d7ebe668c4de6eaa6d8a5b09ee0f53a31846280b32a8a08d",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        },
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/201-online-login/icon-wechat.png",
+          "sha256": "8c1bbace27cbff91c46581a1e7e010eb7aa60c92381eeb66e05794385a6c4ea6",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/button_disabled.png",
+      "sourceSha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "stateFamily": "wechat-login",
+      "state": "disabled",
+      "stretchAxis": "horizontal-only",
+      "fixedHeight": 128,
+      "borderNote": "Left176 protects the WeChat glyph from horizontal stretch; keep native128px height or scale uniformly."
+    },
+    {
+      "id": "om_201_region_smooth",
+      "file": "assets/online-mobile/201-online-login/region-smooth.png",
+      "width": 128,
+      "height": 128,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "693a601bd1b2df2db4b93bef88dcaf496fb736d016f532b446720dbc3fc059cc",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "等比缩小、透明补边；不新增绘画",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/203-contract-race-hud/network-excellent.png",
+          "sha256": "f1af16a6c6f38d21f258a54e284328266c0cb4a499f2bc5f7765e631eb0bfcf0",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/online-mobile/203-contract-race-hud/network-excellent.png",
+      "sourceSha256": "f1af16a6c6f38d21f258a54e284328266c0cb4a499f2bc5f7765e631eb0bfcf0",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "state": "smooth"
+    },
+    {
+      "id": "om_201_region_busy",
+      "file": "assets/online-mobile/201-online-login/region-busy.png",
+      "width": 128,
+      "height": 128,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "2ed115d4d0a2f1c226dc13e2f3451a9eb986dd22102d57b098db577d79b763dd",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "等比缩小、透明补边；不新增绘画",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/203-contract-race-hud/network-medium.png",
+          "sha256": "ffe4560264a2c0aa04e7310550f81fdffb136cde2d60e91eb4cfeb9fed714d8f",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/online-mobile/203-contract-race-hud/network-medium.png",
+      "sourceSha256": "ffe4560264a2c0aa04e7310550f81fdffb136cde2d60e91eb4cfeb9fed714d8f",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "state": "busy"
+    },
+    {
+      "id": "om_201_region_maintenance",
+      "file": "assets/online-mobile/201-online-login/region-maintenance.png",
+      "width": 128,
+      "height": 128,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "0db5ef150dd1cd8b05a9e262e5706df114a954a3b667a2778a8cb237f1a43bb4",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "等比缩小、透明补边；不新增绘画",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/icons/settings.png",
+          "sha256": "41b1120dce74656bc9c9aff6b0490c5eb4ce17fb35e17aa24d7509f225f4ae0b",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/icons/settings.png",
+      "sourceSha256": "41b1120dce74656bc9c9aff6b0490c5eb4ce17fb35e17aa24d7509f225f4ae0b",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "state": "maintenance"
+    },
+    {
+      "id": "om_201_button_notice_normal",
+      "file": "assets/online-mobile/201-online-login/button-notice-normal.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "9cf4785e59c56bf18c50ead4f7a71eeb6ac8fb703ef4ac9fc0e5d5b507d97aa9",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/204-mobile-build-confirm/plate-square-normal.png",
+          "sha256": "f01a6315a7d484d47a4f88454af01002908ab518290fc7428a6a2a25e93097b2",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        },
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/icons/news.png",
+          "sha256": "18a45f8fdf344af2bf6bbd0f2eeb81a2d782b358c73c5d80efdad5e284f5a854",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/online-mobile/204-mobile-build-confirm/plate-square-normal.png",
+      "sourceSha256": "f01a6315a7d484d47a4f88454af01002908ab518290fc7428a6a2a25e93097b2",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "stateFamily": "notice",
+      "state": "normal",
+      "borderNote": "Icon baked as fixed glyph; display square as Simple. Backplate source has its own sliced metadata."
+    },
+    {
+      "id": "om_201_button_notice_pressed",
+      "file": "assets/online-mobile/201-online-login/button-notice-pressed.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "1de316bda9971e4da142e7e80a6d29c92782a43a632ee41597db280ef8a86f47",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/online-mobile/204-mobile-build-confirm/plate-square-pressed.png",
+          "sha256": "0bbcb14b517ffd9069c6a7c4155e88e40ab11aab82f2275169e04b06c39376dd",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        },
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/icons/news.png",
+          "sha256": "18a45f8fdf344af2bf6bbd0f2eeb81a2d782b358c73c5d80efdad5e284f5a854",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/online-mobile/204-mobile-build-confirm/plate-square-pressed.png",
+      "sourceSha256": "0bbcb14b517ffd9069c6a7c4155e88e40ab11aab82f2275169e04b06c39376dd",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "201-online-login",
+      "stateFamily": "notice",
+      "state": "pressed",
+      "borderNote": "Icon baked as fixed glyph; display square as Simple. Backplate source has its own sliced metadata."
+    }
+  ],
+  "reusedControls": [
+    {
+      "label": "账号登录",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    },
+    {
+      "label": "游客体验",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    }
+  ],
+  "dynamicTextPolicy": "玩家名、公司名、邀请码、金额、运量、倒计时、名次和积分变化均为文字层；正式PNG没有这些文字。"
+}

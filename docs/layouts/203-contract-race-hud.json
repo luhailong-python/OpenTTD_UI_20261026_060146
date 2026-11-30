@@ -1,0 +1,612 @@
+{
+  "screenId": "203-contract-race-hud",
+  "referenceResolution": [
+    1920,
+    1080
+  ],
+  "textRegions": [
+    {
+      "text": "官府大单",
+      "rect": [
+        400,
+        73,
+        512,
+        101
+      ],
+      "fontSize": 28,
+      "fontFamily": "Ma Shan Zheng",
+      "color": "#164F45",
+      "alignment": "left"
+    },
+    {
+      "text": "运送木材至云海城",
+      "rect": [
+        400,
+        123,
+        592,
+        147
+      ],
+      "fontSize": 24,
+      "fontFamily": "Noto Sans SC",
+      "color": "#253D35",
+      "alignment": "left"
+    },
+    {
+      "text": "680 / 1,000 吨",
+      "rect": [
+        913,
+        82,
+        1066,
+        109
+      ],
+      "fontSize": 24,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "center"
+    },
+    {
+      "text": "剩余 08:42",
+      "rect": [
+        1283,
+        113,
+        1416,
+        139
+      ],
+      "fontSize": 27,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "center"
+    },
+    {
+      "text": "42 ms",
+      "rect": [
+        1680,
+        124,
+        1752,
+        142
+      ],
+      "fontSize": 25,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "left"
+    },
+    {
+      "text": "云途运输",
+      "rect": [
+        1310,
+        252,
+        1402,
+        275
+      ],
+      "fontSize": 23,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "left"
+    },
+    {
+      "text": "680 吨",
+      "rect": [
+        1695,
+        252,
+        1762,
+        274
+      ],
+      "fontSize": 23,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "right"
+    },
+    {
+      "text": "青岚商行",
+      "rect": [
+        1310,
+        332,
+        1402,
+        355
+      ],
+      "fontSize": 23,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "left"
+    },
+    {
+      "text": "520 吨",
+      "rect": [
+        1695,
+        332,
+        1762,
+        354
+      ],
+      "fontSize": 23,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "right"
+    },
+    {
+      "text": "松风联运",
+      "rect": [
+        1310,
+        412,
+        1402,
+        435
+      ],
+      "fontSize": 23,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "left"
+    },
+    {
+      "text": "410 吨",
+      "rect": [
+        1695,
+        412,
+        1762,
+        434
+      ],
+      "fontSize": 23,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "right"
+    },
+    {
+      "text": "信号优",
+      "rect": [
+        134,
+        889,
+        197,
+        910
+      ],
+      "fontSize": 21,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "center"
+    },
+    {
+      "text": "信号中",
+      "rect": [
+        284,
+        889,
+        347,
+        910
+      ],
+      "fontSize": 21,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "center"
+    },
+    {
+      "text": "延迟高",
+      "rect": [
+        434,
+        889,
+        497,
+        910
+      ],
+      "fontSize": 21,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "center"
+    },
+    {
+      "text": "重连中",
+      "rect": [
+        584,
+        889,
+        647,
+        910
+      ],
+      "fontSize": 21,
+      "fontFamily": "Noto Sans SC",
+      "color": "#164F45",
+      "alignment": "center"
+    },
+    {
+      "text": "云途万里 · 静态排版示例",
+      "rect": [
+        100,
+        1030,
+        306,
+        1048
+      ],
+      "fontSize": 18,
+      "fontFamily": "Noto Sans SC",
+      "color": "#FFF2D1",
+      "alignment": "left"
+    },
+    {
+      "text": "203-contract-race-hud · 1920 × 1080",
+      "rect": [
+        1495,
+        1032,
+        1820,
+        1046
+      ],
+      "fontSize": 18,
+      "fontFamily": "Noto Sans SC",
+      "color": "#FFF2D1",
+      "alignment": "right"
+    }
+  ],
+  "spritePlacements": [
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/contract-banner.png",
+      "rectTopLeftXYWH": [
+        255,
+        55,
+        1280,
+        148
+      ],
+      "border": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/cargo-slot.png",
+      "rectTopLeftXYWH": [
+        279,
+        78,
+        100,
+        100
+      ],
+      "border": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/cargo/wood.png",
+      "rectTopLeftXYWH": [
+        287,
+        84,
+        84,
+        84
+      ],
+      "border": null,
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/progress-slot.png",
+      "rectTopLeftXYWH": [
+        730,
+        116,
+        520,
+        28
+      ],
+      "border": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/progress-fill.png",
+      "rectTopLeftXYWH": [
+        730,
+        116,
+        344,
+        28
+      ],
+      "border": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/arrow-collapse.png",
+      "rectTopLeftXYWH": [
+        1458,
+        105,
+        44,
+        44
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/network-health-plate.png",
+      "rectTopLeftXYWH": [
+        1555,
+        64,
+        265,
+        130
+      ],
+      "border": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/network-excellent.png",
+      "rectTopLeftXYWH": [
+        1570,
+        83,
+        85,
+        85
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/mini-ranking-row.png",
+      "rectTopLeftXYWH": [
+        1230,
+        229,
+        570,
+        64
+      ],
+      "border": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/rank-1.png",
+      "rectTopLeftXYWH": [
+        1241,
+        234,
+        52,
+        52
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/mini-ranking-row.png",
+      "rectTopLeftXYWH": [
+        1230,
+        309,
+        570,
+        64
+      ],
+      "border": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/rank-2.png",
+      "rectTopLeftXYWH": [
+        1241,
+        314,
+        52,
+        52
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/mini-ranking-row.png",
+      "rectTopLeftXYWH": [
+        1230,
+        389,
+        570,
+        64
+      ],
+      "border": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/rank-3.png",
+      "rectTopLeftXYWH": [
+        1241,
+        394,
+        52,
+        52
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "reference-row",
+      "rectTopLeftXYWH": [
+        105,
+        775,
+        620,
+        175
+      ],
+      "border": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "spriteType": "Sliced",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/network-excellent.png",
+      "rectTopLeftXYWH": [
+        126,
+        790,
+        80,
+        80
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/network-medium.png",
+      "rectTopLeftXYWH": [
+        276,
+        790,
+        80,
+        80
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/network-high-latency.png",
+      "rectTopLeftXYWH": [
+        426,
+        790,
+        80,
+        80
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "asset": "assets/online-mobile/203-contract-race-hud/network-reconnecting.png",
+      "rectTopLeftXYWH": [
+        576,
+        790,
+        80,
+        80
+      ],
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spriteType": "Simple",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "notes": [
+    "所有数值、名称、房间码、倒计时、名次和按钮文字均为独立文字层；仅整屏预览显示样例。",
+    "Border顺序 Left, Bottom, Right, Top；Pivot为Unity归一化坐标；未进行Unity接入。",
+    "移动横屏建议安全区 [96,54,1728,972]；图标按钮视觉1920设计像素，实际触控尺寸随设备接入验证。"
+  ]
+}

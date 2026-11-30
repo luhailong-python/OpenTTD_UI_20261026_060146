@@ -1,0 +1,733 @@
+{
+  "screenId": "205-match-settlement",
+  "borderOrder": "Left, Bottom, Right, Top",
+  "pivotCoordinateSystem": "Unity bottom-left normalized",
+  "assets": [
+    {
+      "id": "om_205_honor_transport",
+      "file": "assets/online-mobile/205-match-settlement/honor-transport.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "8d783cfb664362e2ee02e9d4d10a997414256b544be077d8836d42b484f1a2c1",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/online-mobile/online-glyphs.png",
+          "sha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "source-art/online-mobile/online-glyphs.png",
+      "sourceSha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "sourceCropRecord": "records/online-mobile/online-glyphs-crops.json",
+      "cropXYXY": [
+        0,
+        350,
+        362,
+        710
+      ],
+      "sourceGenerationRecord": "source-art/online-mobile/online-glyphs.png.generation.json",
+      "screenId": "205-match-settlement"
+    },
+    {
+      "id": "om_205_honor_revenue",
+      "file": "assets/online-mobile/205-match-settlement/honor-revenue.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "3ef2a663463f00a6739e46dcd7a677c6e4638035db7b125d41c106dfeb5c41c6",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/online-mobile/online-glyphs.png",
+          "sha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "source-art/online-mobile/online-glyphs.png",
+      "sourceSha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "sourceCropRecord": "records/online-mobile/online-glyphs-crops.json",
+      "cropXYXY": [
+        362,
+        350,
+        724,
+        710
+      ],
+      "sourceGenerationRecord": "source-art/online-mobile/online-glyphs.png.generation.json",
+      "screenId": "205-match-settlement"
+    },
+    {
+      "id": "om_205_honor_contract",
+      "file": "assets/online-mobile/205-match-settlement/honor-contract.png",
+      "width": 256,
+      "height": 256,
+      "border": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "4076ec40f654337312d20e9a26345b723d52036324cf489183a4f1fed6b58777",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Simple",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "atlas cell crop; trim using alpha>=32 painted bounds plus 3px; uniform LANCZOS fit to 224px; center on 256px transparent canvas; no repainting; generated alpha preserved within crop",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/source-art/online-mobile/online-glyphs.png",
+          "sha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "source-art/online-mobile/online-glyphs.png",
+      "sourceSha256": "0ac523a15d525d4826acc3b97525e615c3430798bd34a1577396027ec2b0a4d6",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "sourceCropRecord": "records/online-mobile/online-glyphs-crops.json",
+      "cropXYXY": [
+        724,
+        350,
+        1086,
+        710
+      ],
+      "sourceGenerationRecord": "source-art/online-mobile/online-glyphs.png.generation.json",
+      "screenId": "205-match-settlement"
+    },
+    {
+      "id": "om_205_winner_banner",
+      "file": "assets/online-mobile/205-match-settlement/winner-banner.png",
+      "width": 1000,
+      "height": 152,
+      "border": [
+        84,
+        34,
+        84,
+        34
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "c6644a48fb013daf067b4d4f0bb1d6b5a3bc6893c9c87b6f8d1cca4feb14100a",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/button_primary_normal.png",
+      "sourceSha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "205-match-settlement",
+      "reuses": "button_primary_normal",
+      "sourceBorder": [
+        84,
+        34,
+        84,
+        34
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_205_settlement_panel",
+      "file": "assets/online-mobile/205-match-settlement/settlement-panel.png",
+      "width": 1720,
+      "height": 880,
+      "border": [
+        112,
+        116,
+        112,
+        90
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "a2c83e9c7a80d418e2a30e8dcb79f813fdd274e8c4771d5646b9381a6847420a",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/panel_main.png",
+          "sha256": "447958bad8f22f19d6926f86bab378125786ac7c492147f122d371c3beefe85f",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/panel_main.png",
+      "sourceSha256": "447958bad8f22f19d6926f86bab378125786ac7c492147f122d371c3beefe85f",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "205-match-settlement",
+      "reuses": "panel_main",
+      "sourceBorder": [
+        112,
+        116,
+        112,
+        90
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_205_ranking_row_champion",
+      "file": "assets/online-mobile/205-match-settlement/ranking-row-champion.png",
+      "width": 1470,
+      "height": 112,
+      "border": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "03be66a7e9dbc98c713e49770af8d50b4070d69ad3aa0bae7b215faaf896b45a",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row-selected.png",
+          "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row-selected.png",
+      "sourceSha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "205-match-settlement",
+      "reuses": "reference-row-selected",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 0.8296296296296296
+    },
+    {
+      "id": "om_205_ranking_row_normal",
+      "file": "assets/online-mobile/205-match-settlement/ranking-row-normal.png",
+      "width": 1470,
+      "height": 102,
+      "border": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "b4090997b5226fce8264db7d37feb97b9a7f9bfe7f04b94d665beb03ecd74169",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-row.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-row.png",
+      "sourceSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "205-match-settlement",
+      "reuses": "reference-row",
+      "sourceBorder": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sourceCornerScale": 0.7555555555555555
+    },
+    {
+      "id": "om_205_season_progress_slot",
+      "file": "assets/online-mobile/205-match-settlement/season-progress-slot.png",
+      "width": 560,
+      "height": 30,
+      "border": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "59989291567bde9baae45f19ff6d6d52561f71b0ac92978e689a3f25106f626b",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-slider-track.png",
+          "sha256": "5d0f19629caecfeedb87ea9443933f781f8c644595c627c170f9b1e77f4fc570",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-slider-track.png",
+      "sourceSha256": "5d0f19629caecfeedb87ea9443933f781f8c644595c627c170f9b1e77f4fc570",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "205-match-settlement",
+      "reuses": "reference-slider-track",
+      "sourceBorder": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "sourceCornerScale": 1
+    },
+    {
+      "id": "om_205_season_progress_fill",
+      "file": "assets/online-mobile/205-match-settlement/season-progress-fill.png",
+      "width": 560,
+      "height": 30,
+      "border": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sha256": "b104ccdc9c359c77d2e7ef3abf1fd8a7e4266f62a236ebb21b8fc1272f5565a1",
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "spriteType": "Sliced",
+      "textureType": "Sprite (2D and UI)",
+      "spriteMode": "Single",
+      "pixelsPerUnit": 100,
+      "mipMaps": false,
+      "filterMode": "Bilinear",
+      "alphaIsTransparency": true,
+      "dynamicTextBaked": false,
+      "operation": "既有手绘位图九宫格重排；保留原始Alpha；无新增AI调用",
+      "references": [
+        {
+          "absolutePath": "E:/work/image/OpenTTD_UI_20261026_060146/assets/common/reference-slider-fill.png",
+          "sha256": "1803af501f7fcfd94dfb3d88098187a06e6f101037bb104ff5d6532afed8dcf3",
+          "purpose": "实际位图输入；裁切/九宫格/等比合成",
+          "inputType": "direct-raster-input"
+        }
+      ],
+      "referenceCollage": null,
+      "source": "assets/common/reference-slider-fill.png",
+      "sourceSha256": "1803af501f7fcfd94dfb3d88098187a06e6f101037bb104ff5d6532afed8dcf3",
+      "userArtAccepted": false,
+      "unityValidated": false,
+      "screenId": "205-match-settlement",
+      "reuses": "reference-slider-fill",
+      "sourceBorder": [
+        11,
+        0,
+        11,
+        0
+      ],
+      "sourceCornerScale": 1
+    }
+  ],
+  "reusedControls": [
+    {
+      "label": "再来一局",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    },
+    {
+      "label": "分享战绩",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    },
+    {
+      "label": "返回大厅",
+      "textLayer": "independent Noto Sans SC 650, 26px at 1920px design canvas",
+      "states": {
+        "primary-normal": {
+          "file": "assets/common/button_primary_normal.png",
+          "sha256": "b8d0060c423c92436b213c420ecca21ec1924a9b8bef8ab05628ce7006f5f495",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-pressed": {
+          "file": "assets/common/button_primary_pressed.png",
+          "sha256": "3ff2189b8aeb594237bb3c49af721becab2dd526ff775d96bf1f320733c5d561",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "primary-selected": {
+          "file": "assets/common/button_primary_selected.png",
+          "sha256": "c5d42142c5221c67727e7f94d235dd4d021bcfde04fda0cf22b4ce2b207ac746",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-normal": {
+          "file": "assets/common/button_secondary_normal.png",
+          "sha256": "8f1589f71828b5ea52b71e7b16f1246d54c4245355b121d4b7b443a1876d75d8",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "secondary-pressed": {
+          "file": "assets/common/button_secondary_pressed.png",
+          "sha256": "8ffcffae41bd44efac409cc09c68ba7e7a871381e83e3b562b1762fc1341142e",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "disabled": {
+          "file": "assets/common/button_disabled.png",
+          "sha256": "84bede5786ec236b9832d028425d06b24d78b2d3f4fb272549dfbea2bcef16bd",
+          "border": [
+            84,
+            34,
+            84,
+            34
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "redrawn": false
+    }
+  ],
+  "dynamicTextPolicy": "玩家名、公司名、邀请码、金额、运量、倒计时、名次和积分变化均为文字层；正式PNG没有这些文字。"
+}
