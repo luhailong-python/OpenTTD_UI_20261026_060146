@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "F:\\work\\image\\designs\\ui-standard-references\\jianghu-duel\\03-guild-wall-approved.png",
+    "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+    "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+  ],
+  "output_path": "E:\\work\\image\\OpenTTD_UI_20261026_060146\\source-art\\cross-platform-cny\\cny-wealth-decor-sheet.png",
+  "sha256": "93b3703f9e80f642cd35a8f0408c27fbd43d454e5516d8b72bdcaa2fb2f17837",
+  "bytes": 1416515,
+  "created_utc": "2026-12-01T07:47:06Z",
+  "usage": {
+    "input_tokens": 4802,
+    "input_tokens_details": {
+      "image_tokens": 4508,
+      "text_tokens": 294
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 11826
+  }
+}
